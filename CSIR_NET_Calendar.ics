@@ -1,0 +1,1228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CSIR NET 2026 Battle Plan//Biswarup Nandi//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSIR NET 2026 – Biswarup's Battle Plan
+X-WR-TIMEZONE:Asia/Calcutta
+X-WR-CALDESC:Hour-by-hour CSIR UGC DBT NET study plan. Exam: 19 Dec 2026 3PM IST.
+BEGIN:VTIMEZONE
+TZID:Asia/Calcutta
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+
+BEGIN:VEVENT
+UID:csirnet-day1-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T060000
+DTEND;TZID=Asia/Calcutta:20261125T073000
+SUMMARY:📖 [DAY 1 – HOLIDAY] Biochemistry U1: Biomolecules (3 videos)
+DESCRIPTION:3 biochemistry lectures (amino acids\, sugars\, lipids). Take notes. 1 hr each realistic at 1.75x. Watch → Notes → Recall.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-morning2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T073000
+DTEND;TZID=Asia/Calcutta:20261125T090000
+SUMMARY:📖 [DAY 1] Biochemistry U1: Biomolecules cont. (2 more videos)
+DESCRIPTION:Continue biochemistry lectures. Active recall after each. Write 5 key points per video.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-break1@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T090000
+DTEND;TZID=Asia/Calcutta:20261125T093000
+SUMMARY:☕ Break / Breakfast
+DESCRIPTION:Rest 30 min. Eat well.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-mid@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T093000
+DTEND;TZID=Asia/Calcutta:20261125T120000
+SUMMARY:📖 [DAY 1] Biochemistry U1: Proteins & Enzymes (3 videos)
+DESCRIPTION:3 more biochemistry videos on proteins and enzymes. Active recall after each.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-lunch@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T120000
+DTEND;TZID=Asia/Calcutta:20261125T130000
+SUMMARY:🍽️ Lunch Break
+DESCRIPTION:Eat lunch. Rest 15 min. Light review of morning notes.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-afternoon@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T130000
+DTEND;TZID=Asia/Calcutta:20261125T160000
+SUMMARY:📖 [DAY 1] Biochemistry U1: Metabolism Overview (3 videos)
+DESCRIPTION:Glycolysis\, TCA cycle overview. Write 5 key points per video after watching.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-pyq@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T160000
+DTEND;TZID=Asia/Calcutta:20261125T173000
+SUMMARY:📝 [DAY 1] PYQ Practice – Biochemistry U1
+DESCRIPTION:Solve previous year questions on Unit 1 Biochemistry. Mark errors. Review answers.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-break2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T173000
+DTEND;TZID=Asia/Calcutta:20261125T183000
+SUMMARY:☕ Short Break / Snack
+DESCRIPTION:Stretch. Snack. 30 min rest.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T183000
+DTEND;TZID=Asia/Calcutta:20261125T213000
+SUMMARY:📖 [DAY 1] Biochemistry U2: Metabolism Deep-Dive (3 videos)
+DESCRIPTION:Detailed metabolism videos. TCA\, ETC\, Oxidative Phosphorylation. Take detailed notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T213000
+DTEND;TZID=Asia/Calcutta:20261125T230000
+SUMMARY:🔄 [DAY 1] Revision & Day Summary
+DESCRIPTION:Revise all notes from today. Mind map creation. Plan tomorrow.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day1-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261125T230000
+DTEND;TZID=Asia/Calcutta:20261126T010000
+SUMMARY:📖 [DAY 1] Biochemistry U2: Lipid & Amino Acid Metabolism (2 videos)
+DESCRIPTION:Lipid metabolism\, amino acid catabolism. Keep energy up. Short breaks between.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day2-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261126T060000
+DTEND;TZID=Asia/Calcutta:20261126T083000
+SUMMARY:📖 [DAY 2 – WED] College Break 10-6 | Morning: Biochemistry U2 (2 videos)
+DESCRIPTION:2 more metabolism videos before college. Quick active recall. No compromise.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day2-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261126T100000
+DTEND;TZID=Asia/Calcutta:20261126T180000
+SUMMARY:🏫 College / Classes + Lab (10 AM – 6 PM)
+DESCRIPTION:College time. Use free periods or breaks to review notes on phone. 2 hrs free in between for NET study.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day2-college-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261126T120000
+DTEND;TZID=Asia/Calcutta:20261126T140000
+SUMMARY:📱 [DAY 2] College Break – Biochemistry PYQ Review (Mobile)
+DESCRIPTION:Review biochemistry PYQs on mobile. 1-2 hr college break slot. Quick MCQs.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day2-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261126T183000
+DTEND;TZID=Asia/Calcutta:20261126T213000
+SUMMARY:📖 [DAY 2] Biochemistry U3: Molecular Biology – DNA Structure (3 videos)
+DESCRIPTION:DNA structure\, replication videos. 3 lectures. Active recall after each.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day2-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261126T213000
+DTEND;TZID=Asia/Calcutta:20261126T230000
+SUMMARY:🔄 [DAY 2] Revision + PYQ Practice U2-U3
+DESCRIPTION:Review metabolism + molecular biology notes. PYQ drill for 45 min.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day2-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261126T230000
+DTEND;TZID=Asia/Calcutta:20261127T010000
+SUMMARY:📖 [DAY 2] Molecular Biology – Transcription & Translation (2 videos)
+DESCRIPTION:Transcription\, translation mechanism videos. Detailed notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day3-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261127T060000
+DTEND;TZID=Asia/Calcutta:20261127T083000
+SUMMARY:📖 [DAY 3 – THU] Morning: Molecular Biology (2 videos)
+DESCRIPTION:Gene expression regulation. Operons. Active recall.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day3-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261127T100000
+DTEND;TZID=Asia/Calcutta:20261127T180000
+SUMMARY:🏫 College / Classes + Lab (10 AM – 6 PM)
+DESCRIPTION:College time. Use breaks for mobile PYQ review.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day3-college-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261127T120000
+DTEND;TZID=Asia/Calcutta:20261127T140000
+SUMMARY:📱 [DAY 3] College Break – Molecular Biology Review
+DESCRIPTION:Review Mol Bio notes on mobile / flashcards.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day3-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261127T183000
+DTEND;TZID=Asia/Calcutta:20261127T213000
+SUMMARY:📖 [DAY 3] Genetics U4: Mendelian + Linkage (3 videos)
+DESCRIPTION:Genetics unit. Mendelian laws\, linkage\, recombination. Take notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day3-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261127T213000
+DTEND;TZID=Asia/Calcutta:20261127T233000
+SUMMARY:📝 [DAY 3] PYQ Practice – U3-U4
+DESCRIPTION:PYQ drill on molecular biology and genetics. Mark hard ones for revision.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day3-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261127T233000
+DTEND;TZID=Asia/Calcutta:20261128T010000
+SUMMARY:📖 [DAY 3] Genetics: Mutation & Chromosome (2 videos)
+DESCRIPTION:Mutations\, chromosomal aberrations. Last 1.5 hr of day.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day4-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261128T060000
+DTEND;TZID=Asia/Calcutta:20261128T083000
+SUMMARY:📖 [DAY 4 – FRI] Morning: Genetics cont. (2 videos)
+DESCRIPTION:Population genetics\, Hardy Weinberg. Active recall.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day4-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261128T100000
+DTEND;TZID=Asia/Calcutta:20261128T180000
+SUMMARY:🏫 College / Classes + Lab (10 AM – 6 PM)
+DESCRIPTION:College time. 2 hr break slot for NET study/review.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day4-college-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261128T120000
+DTEND;TZID=Asia/Calcutta:20261128T140000
+SUMMARY:📱 [DAY 4] College Break – Genetics PYQ
+DESCRIPTION:Genetics PYQ practice on mobile. Quick MCQ revision.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day4-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261128T183000
+DTEND;TZID=Asia/Calcutta:20261128T213000
+SUMMARY:📖 [DAY 4] Cell Biology U5: Cell Structure (3 videos)
+DESCRIPTION:Cell organelles\, membranes\, transport. 3 videos. Full notes + recall.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day4-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261128T213000
+DTEND;TZID=Asia/Calcutta:20261128T233000
+SUMMARY:🔄 [DAY 4] Revision + PYQ U4-U5
+DESCRIPTION:Revise genetics and cell biology. PYQ drill.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day4-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261128T233000
+DTEND;TZID=Asia/Calcutta:20261129T010000
+SUMMARY:📖 [DAY 4] Cell Biology: Signal Transduction (2 videos)
+DESCRIPTION:Cell signaling\, receptors\, second messengers. Detailed notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T060000
+DTEND;TZID=Asia/Calcutta:20261129T093000
+SUMMARY:📖 [DAY 5 – SAT FREE] Cell Biology U5 cont. (3 videos)
+DESCRIPTION:Full free day. Cell cycle\, apoptosis\, cancer biology videos.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T093000
+DTEND;TZID=Asia/Calcutta:20261129T100000
+SUMMARY:☕ Break
+DESCRIPTION:Rest 30 min.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-mid@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T100000
+DTEND;TZID=Asia/Calcutta:20261129T130000
+SUMMARY:📖 [DAY 5] Cell Biology: Cytoskeleton & Cell Division (3 videos)
+DESCRIPTION:Cytoskeleton\, mitosis\, meiosis. Full notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-lunch@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T130000
+DTEND;TZID=Asia/Calcutta:20261129T140000
+SUMMARY:🍽️ Lunch Break
+DESCRIPTION:Eat. Rest 30 min.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-afternoon@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T140000
+DTEND;TZID=Asia/Calcutta:20261129T170000
+SUMMARY:📝 [DAY 5] PYQ Marathon – U5 Cell Biology (3 hrs)
+DESCRIPTION:Full PYQ session on cell biology. Time yourself. Mark errors. Review all wrong answers.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-break2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T170000
+DTEND;TZID=Asia/Calcutta:20261129T173000
+SUMMARY:☕ Short Break
+DESCRIPTION:30 min rest.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T173000
+DTEND;TZID=Asia/Calcutta:20261129T213000
+SUMMARY:📖 [DAY 5] Microbiology U6: Bacteriology (4 videos)
+DESCRIPTION:Bacteria types\, growth\, culture. 4 lectures + notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T213000
+DTEND;TZID=Asia/Calcutta:20261129T230000
+SUMMARY:🔄 [DAY 5] Revision + Weekly Summary
+DESCRIPTION:Week 1 revision. Mind map all units covered. Plan Week 2.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day5-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261129T230000
+DTEND;TZID=Asia/Calcutta:20261130T010000
+SUMMARY:📖 [DAY 5] Microbiology: Viruses & Fungi (2 videos)
+DESCRIPTION:Virology basics\, fungal biology. Keep notes short and focused.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T060000
+DTEND;TZID=Asia/Calcutta:20261130T093000
+SUMMARY:📖 [DAY 6 – SUN FREE] Microbiology U6 cont. (3 videos)
+DESCRIPTION:Microbial genetics\, recombination. Full free day.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T093000
+DTEND;TZID=Asia/Calcutta:20261130T100000
+SUMMARY:☕ Break
+DESCRIPTION:Rest 30 min.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-mid@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T100000
+DTEND;TZID=Asia/Calcutta:20261130T130000
+SUMMARY:📖 [DAY 6] Immunology U7: Innate Immunity (3 videos)
+DESCRIPTION:Innate immunity\, complement system\, inflammation. Take notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-lunch@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T130000
+DTEND;TZID=Asia/Calcutta:20261130T140000
+SUMMARY:🍽️ Lunch Break
+DESCRIPTION:Eat. Rest.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-afternoon@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T140000
+DTEND;TZID=Asia/Calcutta:20261130T170000
+SUMMARY:📖 [DAY 6] Immunology: Adaptive Immunity + Antibodies (3 videos)
+DESCRIPTION:B cells\, T cells\, antibodies\, immunoglobulins. Very important for NET.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-break2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T170000
+DTEND;TZID=Asia/Calcutta:20261130T173000
+SUMMARY:☕ Short Break
+DESCRIPTION:Rest 30 min.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T173000
+DTEND;TZID=Asia/Calcutta:20261130T213000
+SUMMARY:📝 [DAY 6] PYQ Marathon – U6-U7 (Micro + Immuno)
+DESCRIPTION:PYQ drill on microbiology and immunology. Mark errors. Review all wrong answers.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T213000
+DTEND;TZID=Asia/Calcutta:20261130T233000
+SUMMARY:🔄 [DAY 6] Revision + PYQ Error Review
+DESCRIPTION:Review all errors from PYQ marathon. Create error log.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day6-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261130T233000
+DTEND;TZID=Asia/Calcutta:20261201T010000
+SUMMARY:📖 [DAY 6] Immunology: Vaccines + Immunodeficiency (2 videos)
+DESCRIPTION:Vaccines\, immunodeficiency disorders. Quick notes.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day7-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261201T060000
+DTEND;TZID=Asia/Calcutta:20261201T083000
+SUMMARY:📖 [DAY 7 – MON] Morning: Ecology U8 (2 videos)
+DESCRIPTION:Ecological concepts\, biomes\, population ecology. Before college.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day7-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261201T100000
+DTEND;TZID=Asia/Calcutta:20261201T180000
+SUMMARY:🏫 College / Classes + Lab (10 AM – 6 PM)
+DESCRIPTION:College. Use 2 hr break for PYQ / notes review.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day7-college-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261201T120000
+DTEND;TZID=Asia/Calcutta:20261201T140000
+SUMMARY:📱 [DAY 7] College Break – Immunology PYQ
+DESCRIPTION:Quick immunology PYQs on mobile.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day7-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261201T183000
+DTEND;TZID=Asia/Calcutta:20261201T213000
+SUMMARY:📖 [DAY 7] Ecology U8: Community + Ecosystem (3 videos)
+DESCRIPTION:Community ecology\, food webs\, nutrient cycles. Important topics.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day7-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261201T213000
+DTEND;TZID=Asia/Calcutta:20261201T233000
+SUMMARY:📝 [DAY 7] PYQ Practice – U8 Ecology
+DESCRIPTION:Ecology PYQ drill. Mark hard ones.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day7-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261201T233000
+DTEND;TZID=Asia/Calcutta:20261202T010000
+SUMMARY:📖 [DAY 7] Ecology: Evolution + Biodiversity (2 videos)
+DESCRIPTION:Evolution mechanisms\, biodiversity conservation. Notes + recall.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day8-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261202T060000
+DTEND;TZID=Asia/Calcutta:20261202T083000
+SUMMARY:📖 [DAY 8 – TUE] Morning: Physiology U9 – Plant (2 videos)
+DESCRIPTION:Plant physiology\, photosynthesis\, respiration. Quick morning session.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day8-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261202T100000
+DTEND;TZID=Asia/Calcutta:20261202T180000
+SUMMARY:🏫 College / Classes + Lab (10 AM – 6 PM)
+DESCRIPTION:College. 2 hr break for NET study.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day8-college-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261202T120000
+DTEND;TZID=Asia/Calcutta:20261202T140000
+SUMMARY:📱 [DAY 8] College Break – Ecology + Physiology PYQ
+DESCRIPTION:PYQ practice during college break.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day8-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261202T183000
+DTEND;TZID=Asia/Calcutta:20261202T213000
+SUMMARY:📖 [DAY 8] Physiology U9: Animal Physiology (3 videos)
+DESCRIPTION:Animal physiology\, nervous system\, endocrinology. Very important.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day8-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261202T213000
+DTEND;TZID=Asia/Calcutta:20261202T233000
+SUMMARY:🔄 [DAY 8] Revision + PYQ U9 Physiology
+DESCRIPTION:Physiology PYQ drill and revision.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day8-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261202T233000
+DTEND;TZID=Asia/Calcutta:20261203T010000
+SUMMARY:📖 [DAY 8] Physiology: Reproductive + Developmental (2 videos)
+DESCRIPTION:Reproduction\, development biology videos.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day9-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261203T060000
+DTEND;TZID=Asia/Calcutta:20261203T083000
+SUMMARY:📖 [DAY 9 – WED] Morning: Biotechnology U10 (2 videos)
+DESCRIPTION:Recombinant DNA\, cloning vectors. Morning session.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day9-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261203T100000
+DTEND;TZID=Asia/Calcutta:20261203T180000
+SUMMARY:🏫 College / Classes + Lab (10 AM – 6 PM)
+DESCRIPTION:College. Use breaks for PYQ on mobile.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day9-college-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261203T120000
+DTEND;TZID=Asia/Calcutta:20261203T140000
+SUMMARY:📱 [DAY 9] College Break – Biotechnology PYQ
+DESCRIPTION:Biotechnology PYQ quick drill on mobile.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day9-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261203T183000
+DTEND;TZID=Asia/Calcutta:20261203T213000
+SUMMARY:📖 [DAY 9] Biotechnology U10: PCR + Blotting + Gel Techniques (3 videos)
+DESCRIPTION:PCR\, blotting techniques\, gel electrophoresis. Lab technique theory.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day9-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261203T213000
+DTEND;TZID=Asia/Calcutta:20261203T233000
+SUMMARY:📝 [DAY 9] PYQ Marathon – U10 Biotechnology
+DESCRIPTION:Biotechnology PYQ drill. Important exam topic.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day9-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261203T233000
+DTEND;TZID=Asia/Calcutta:20261204T010000
+SUMMARY:📖 [DAY 9] Biotechnology: Genomics + Proteomics (2 videos)
+DESCRIPTION:Genomics\, proteomics\, transcriptomics basics.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day10-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261204T060000
+DTEND;TZID=Asia/Calcutta:20261204T083000
+SUMMARY:📖 [DAY 10 – THU] Morning: Biotech U10 cont. + U1-U3 Revision
+DESCRIPTION:Continue biotech + begin full U1-U3 revision pass. Weak spots focus.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day10-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261204T100000
+DTEND;TZID=Asia/Calcutta:20261204T180000
+SUMMARY:🏫 College / Classes + Lab (10 AM – 6 PM)
+DESCRIPTION:College. Break slot for NET revision.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day10-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261204T183000
+DTEND;TZID=Asia/Calcutta:20261204T213000
+SUMMARY:🔄 [DAY 10] Full Revision Pass – U1-U3 (Biochem + Mol Bio + Genetics)
+DESCRIPTION:Full notes revision pass. Speed reading + highlighting weak spots. No new videos.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day10-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261204T213000
+DTEND;TZID=Asia/Calcutta:20261205T010000
+SUMMARY:📝 [DAY 10] PYQ Timed Test – U1-U3 (45 questions in 90 min)
+DESCRIPTION:Timed mock partial test on biochemistry\, mol bio\, genetics.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-endsem-block1@biswarup
+DTSTART;TZID=Asia/Calcutta:20261205T090000
+DTEND;TZID=Asia/Calcutta:20261205T130000
+SUMMARY:📚 [END-SEM] BT Exams Dec 5-6 (Flex Block)
+DESCRIPTION:End semester exams BT 223/210. Keep NET study in morning and after exam.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day11-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261205T143000
+DTEND;TZID=Asia/Calcutta:20261205T213000
+SUMMARY:🔄 [DAY 11] Post End-Sem: Revision U4-U6 (Cell Bio + Micro + Immuno)
+DESCRIPTION:Revise unit 4-6 fully. No new videos. PYQ drill.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day11-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261205T213000
+DTEND;TZID=Asia/Calcutta:20261206T010000
+SUMMARY:📝 [DAY 11] PYQ Timed Test – U4-U6
+DESCRIPTION:Timed PYQ on cell bio\, microbiology\, immunology.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-endsem-block2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261206T090000
+DTEND;TZID=Asia/Calcutta:20261206T130000
+SUMMARY:📚 [END-SEM] BT Exams Dec 6-7 (Flex Block)
+DESCRIPTION:End semester exams BT 224/279.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day12-free@biswarup
+DTSTART;TZID=Asia/Calcutta:20261206T060000
+DTEND;TZID=Asia/Calcutta:20261206T090000
+SUMMARY:📖 [DAY 12 – SAT] Morning: Revision U7-U8 (Before End-Sem)
+DESCRIPTION:Saturday. Revise Ecology + Evolution before any exam.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day12-afternoon@biswarup
+DTSTART;TZID=Asia/Calcutta:20261206T140000
+DTEND;TZID=Asia/Calcutta:20261206T213000
+SUMMARY:🔄 [DAY 12] Revision U7-U8-U9 + PYQ Drill
+DESCRIPTION:Ecology + Physiology revision + PYQ practice. Free Saturday afternoon.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day12-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261206T213000
+DTEND;TZID=Asia/Calcutta:20261207T010000
+SUMMARY:📝 [DAY 12] PYQ Timed Test – U7-U9
+DESCRIPTION:Timed PYQ session on ecology\, physiology.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day13-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261207T060000
+DTEND;TZID=Asia/Calcutta:20261207T093000
+SUMMARY:📖 [DAY 13 – SUN FREE] Full Revision U10 Biotechnology
+DESCRIPTION:Sunday free day. Complete biotechnology unit revision.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day13-mid@biswarup
+DTSTART;TZID=Asia/Calcutta:20261207T100000
+DTEND;TZID=Asia/Calcutta:20261207T130000
+SUMMARY:📝 [DAY 13] MOCK TEST 1 – Full Syllabus (3 hrs)
+DESCRIPTION:Full mock test #1. All 10 units. 3 hours. Exam conditions. No breaks.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day13-lunch@biswarup
+DTSTART;TZID=Asia/Calcutta:20261207T130000
+DTEND;TZID=Asia/Calcutta:20261207T140000
+SUMMARY:🍽️ Lunch Break
+DESCRIPTION:Eat lunch. Rest.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day13-analysis@biswarup
+DTSTART;TZID=Asia/Calcutta:20261207T140000
+DTEND;TZID=Asia/Calcutta:20261207T170000
+SUMMARY:🔍 [DAY 13] Mock Test 1 Analysis + Error Log
+DESCRIPTION:Analyze mock test errors. Create error log. Prioritize weak areas.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day13-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261207T173000
+DTEND;TZID=Asia/Calcutta:20261207T213000
+SUMMARY:🔄 [DAY 13] Targeted Revision – Mock Test Errors
+DESCRIPTION:Study the specific topics missed in mock test 1. Targeted revision.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day13-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261207T213000
+DTEND;TZID=Asia/Calcutta:20261207T233000
+SUMMARY:📝 [DAY 13] PYQ Error Revision + Re-attempt
+DESCRIPTION:Re-attempt error questions. Consolidate weak areas.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day13-night2@biswarup
+DTSTART;TZID=Asia/Calcutta:20261207T233000
+DTEND;TZID=Asia/Calcutta:20261208T010000
+SUMMARY:🔄 [DAY 13] End-Sem Prep Overlap + NET Weak Topic Review
+DESCRIPTION:Light revision. Prep any remaining end-sem exam topics. Sleep well.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-endsem-block3@biswarup
+DTSTART;TZID=Asia/Calcutta:20261208T090000
+DTEND;TZID=Asia/Calcutta:20261208T130000
+SUMMARY:📚 [END-SEM] BT Exams Dec 8-9 (Flex Block)
+DESCRIPTION:End semester exams BT 282/229.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day14-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261208T143000
+DTEND;TZID=Asia/Calcutta:20261208T213000
+SUMMARY:🔄 [DAY 14] Full Syllabus Rapid Revision Pass 1 (U1-U5)
+DESCRIPTION:Speed revision U1-U5. Notes only. Highlight and tag key formulae and facts.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day14-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261208T213000
+DTEND;TZID=Asia/Calcutta:20261209T010000
+SUMMARY:📝 [DAY 14] PYQ Rapid Fire – U1-U5 (45 min)
+DESCRIPTION:Rapid fire PYQ on first 5 units. No looking up answers during.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-endsem-block4@biswarup
+DTSTART;TZID=Asia/Calcutta:20261209T090000
+DTEND;TZID=Asia/Calcutta:20261209T130000
+SUMMARY:📚 [END-SEM] BT Exams Dec 9-10 (Flex Block)
+DESCRIPTION:End semester exams (remaining BT courses).
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day15-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261209T143000
+DTEND;TZID=Asia/Calcutta:20261209T213000
+SUMMARY:🔄 [DAY 15] Full Syllabus Rapid Revision Pass 2 (U6-U10)
+DESCRIPTION:Speed revision U6-U10. Notes only. Highlight key facts.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day15-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261209T213000
+DTEND;TZID=Asia/Calcutta:20261210T010000
+SUMMARY:📝 [DAY 15] PYQ Rapid Fire – U6-U10
+DESCRIPTION:Rapid fire PYQ on units 6-10. Mark errors.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-endsem-block5@biswarup
+DTSTART;TZID=Asia/Calcutta:20261210T090000
+DTEND;TZID=Asia/Calcutta:20261210T130000
+SUMMARY:📚 [END-SEM] Last Exams Dec 10-12 (Flex Block)
+DESCRIPTION:End semester exam wrap-up period.
+LOCATION:College
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day16-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261210T143000
+DTEND;TZID=Asia/Calcutta:20261210T213000
+SUMMARY:📝 [DAY 16] PYQ Marathon – Mixed All Units (3 hrs)
+DESCRIPTION:Mixed unit PYQ marathon. Full 3 hrs. Timed.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day16-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261210T213000
+DTEND;TZID=Asia/Calcutta:20261211T010000
+SUMMARY:🔄 [DAY 16] Error Analysis + Targeted Revision
+DESCRIPTION:Review all PYQ errors. Targeted notes revision.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day17-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261211T060000
+DTEND;TZID=Asia/Calcutta:20261211T093000
+SUMMARY:🔄 [DAY 17 – THU] Weak Topics Deep Dive (3 hrs)
+DESCRIPTION:Focus on the 3-5 weakest topics identified from PYQs and mocks. Targeted study.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day17-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261211T100000
+DTEND;TZID=Asia/Calcutta:20261211T180000
+SUMMARY:🏫 College / Classes (10 AM – 6 PM)
+DESCRIPTION:Last few college days. Use every break for revision.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day17-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261211T183000
+DTEND;TZID=Asia/Calcutta:20261211T213000
+SUMMARY:📝 [DAY 17] PYQ Set – Previous 5 Years Mixed
+DESCRIPTION:Last 5 years PYQ mixed set. Exam simulation.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day17-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261211T213000
+DTEND;TZID=Asia/Calcutta:20261212T010000
+SUMMARY:🔄 [DAY 17] Error Revision + Flash Cards
+DESCRIPTION:Review errors. Create flash cards for key facts.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day18-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261212T060000
+DTEND;TZID=Asia/Calcutta:20261212T093000
+SUMMARY:🔄 [DAY 18 – FRI] Rapid Revision Flash Cards (All Units)
+DESCRIPTION:Go through all flash cards. Quick active recall session.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day18-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261212T100000
+DTEND;TZID=Asia/Calcutta:20261212T180000
+SUMMARY:🏫 College / Last Classes
+DESCRIPTION:Last college day possibly. Use every break for flash card review.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day18-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261212T183000
+DTEND;TZID=Asia/Calcutta:20261212T213000
+SUMMARY:📝 [DAY 18] PYQ Marathon – Hard Flagged Questions
+DESCRIPTION:All flagged hard questions from previous sessions. Last hard push.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day18-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261212T213000
+DTEND;TZID=Asia/Calcutta:20261213T010000
+SUMMARY:🔄 [DAY 18] Comprehensive Revision Notes
+DESCRIPTION:Write a 1-page summary per unit. Final comprehensive notes pass.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day19-mock@biswarup
+DTSTART;TZID=Asia/Calcutta:20261213T060000
+DTEND;TZID=Asia/Calcutta:20261213T090000
+SUMMARY:📝 [DAY 19 – SAT] MOCK TEST 2 – Full Exam Simulation (3 hrs)
+DESCRIPTION:Full mock test #2 in exam conditions. 6-9 AM simulating exam time slot.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day19-analysis@biswarup
+DTSTART;TZID=Asia/Calcutta:20261213T093000
+DTEND;TZID=Asia/Calcutta:20261213T113000
+SUMMARY:🔍 [DAY 19] Mock Test 2 Analysis
+DESCRIPTION:Detailed analysis of mock test 2. Errors and scoring.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day19-revision@biswarup
+DTSTART;TZID=Asia/Calcutta:20261213T120000
+DTEND;TZID=Asia/Calcutta:20261213T150000
+SUMMARY:🍽️ Lunch + Rest
+DESCRIPTION:Eat. Rest. Light walk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day19-afternoon@biswarup
+DTSTART;TZID=Asia/Calcutta:20261213T150000
+DTEND;TZID=Asia/Calcutta:20261213T213000
+SUMMARY:🔄 [DAY 19] Targeted Revision – Mock 2 Errors (All Day)
+DESCRIPTION:All afternoon and evening: targeted revision based on mock 2 error analysis.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day19-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261213T213000
+DTEND;TZID=Asia/Calcutta:20261214T010000
+SUMMARY:📝 [DAY 19] Flash Card Blitz – All Units
+DESCRIPTION:Flash card rapid fire. All units. No new material.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day20-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261214T060000
+DTEND;TZID=Asia/Calcutta:20261214T093000
+SUMMARY:🔄 [DAY 20 – SUN FREE] Final Weak Topics Sweep
+DESCRIPTION:Sunday free day. 3 hr targeted weak topic session.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day20-mid@biswarup
+DTSTART;TZID=Asia/Calcutta:20261214T100000
+DTEND;TZID=Asia/Calcutta:20261214T130000
+SUMMARY:📝 [DAY 20] PYQ Set – Last 3 Years Mixed (All Units)
+DESCRIPTION:Last 3 years mixed PYQ set. Focus on accuracy.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day20-lunch@biswarup
+DTSTART;TZID=Asia/Calcutta:20261214T130000
+DTEND;TZID=Asia/Calcutta:20261214T143000
+SUMMARY:🍽️ Lunch + Rest
+DESCRIPTION:Eat. 30 min rest.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day20-afternoon@biswarup
+DTSTART;TZID=Asia/Calcutta:20261214T143000
+DTEND;TZID=Asia/Calcutta:20261214T213000
+SUMMARY:🔄 [DAY 20] Comprehensive Rapid Revision – All 10 Units
+DESCRIPTION:Rapid revision of all 10 units. 40 min per unit. Notes-based.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day20-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261214T213000
+DTEND;TZID=Asia/Calcutta:20261215T010000
+SUMMARY:📝 [DAY 20] Final PYQ Error Re-attempt
+DESCRIPTION:Re-attempt all previously flagged hard PYQ questions.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day21-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261215T060000
+DTEND;TZID=Asia/Calcutta:20261215T083000
+SUMMARY:🔄 [DAY 21 – MON] Morning Revision U1-U3
+DESCRIPTION:Quick morning revision of biochemistry\, mol bio\, genetics.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day21-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261215T100000
+DTEND;TZID=Asia/Calcutta:20261215T160000
+SUMMARY:🏫 College (if any) / 10 AM – 4 PM
+DESCRIPTION:College. NET flash cards during all breaks.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day21-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261215T163000
+DTEND;TZID=Asia/Calcutta:20261215T213000
+SUMMARY:🔄 [DAY 21] Revision U4-U7
+DESCRIPTION:Cell bio\, micro\, immunology\, ecology revision.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day21-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261215T213000
+DTEND;TZID=Asia/Calcutta:20261216T010000
+SUMMARY:📝 [DAY 21] Flash Cards + PYQ Error Revisit
+DESCRIPTION:Flash card review. Re-attempt errors one last time.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day22-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261216T060000
+DTEND;TZID=Asia/Calcutta:20261216T083000
+SUMMARY:🔄 [DAY 22 – TUE] Morning Revision U8-U10
+DESCRIPTION:Physiology\, biotechnology final revision.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day22-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261216T100000
+DTEND;TZID=Asia/Calcutta:20261216T160000
+SUMMARY:🏫 College (if any) / 10 AM – 4 PM
+DESCRIPTION:College. Keep flash cards handy.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day22-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261216T163000
+DTEND;TZID=Asia/Calcutta:20261216T213000
+SUMMARY:📝 [DAY 22] MOCK TEST 3 – Final Full Simulation (3 hrs)
+DESCRIPTION:Full mock test #3. All 10 units. 3 hours. Must complete under timed conditions.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day22-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261216T213000
+DTEND;TZID=Asia/Calcutta:20261217T010000
+SUMMARY:🔍 [DAY 22] Mock Test 3 Analysis + Priority List
+DESCRIPTION:Analyze mock 3. Create final priority revision list for last 2 days.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day23-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261217T060000
+DTEND;TZID=Asia/Calcutta:20261217T093000
+SUMMARY:🔄 [DAY 23 – WED] Final Targeted Revision – Priority Topics
+DESCRIPTION:Last day of intense study. Only the highest priority error topics.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day23-college@biswarup
+DTSTART;TZID=Asia/Calcutta:20261217T100000
+DTEND;TZID=Asia/Calcutta:20261217T160000
+SUMMARY:🏫 College (if any) / 10 AM – 4 PM
+DESCRIPTION:If college\, only revise flash cards on mobile.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day23-evening@biswarup
+DTSTART;TZID=Asia/Calcutta:20261217T163000
+DTEND;TZID=Asia/Calcutta:20261217T213000
+SUMMARY:🔄 [DAY 23] Speed Revision All 10 Units – Final Pass
+DESCRIPTION:Final speed revision pass. 30 min per unit. Only key facts and formulae.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day23-night@biswarup
+DTSTART;TZID=Asia/Calcutta:20261217T213000
+DTEND;TZID=Asia/Calcutta:20261217T230000
+SUMMARY:📝 [DAY 23] Quick PYQ Flash + Flash Cards
+DESCRIPTION:Rapid PYQ flash run. No detailed reading. Just recall and confirm.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day23-sleep@biswarup
+DTSTART;TZID=Asia/Calcutta:20261217T230000
+DTEND;TZID=Asia/Calcutta:20261218T060000
+SUMMARY:😴 SLEEP – Important for exam performance
+DESCRIPTION:Sleep by 11 PM. At least 7 hrs sleep before exam eve.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T060000
+DTEND;TZID=Asia/Calcutta:20261218T090000
+SUMMARY:🔄 [DAY 24 – EXAM EVE THU] Light Revision – Key Formulae Only
+DESCRIPTION:Exam eve. Very light revision only. Only look at summary notes and key formulae. No new material.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-break@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T090000
+DTEND;TZID=Asia/Calcutta:20261218T100000
+SUMMARY:☕ Breakfast + Walk
+DESCRIPTION:Eat proper breakfast. Short walk. Keep mind calm.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-mid@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T100000
+DTEND;TZID=Asia/Calcutta:20261218T120000
+SUMMARY:📋 [DAY 24] Exam Checklist + Document Preparation
+DESCRIPTION:Prepare all exam documents: admit card\, ID proof. Pack your bag. Plan exam day travel.
+LOCATION:Home
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-afternoon@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T120000
+DTEND;TZID=Asia/Calcutta:20261218T130000
+SUMMARY:🍽️ Lunch
+DESCRIPTION:Eat proper lunch. Rest for 30 min.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-light-rev@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T130000
+DTEND;TZID=Asia/Calcutta:20261218T160000
+SUMMARY:🔄 [DAY 24] Light Flash Card Review – Most Important Facts
+DESCRIPTION:Only the most important flash cards. No new reading. Easy practice.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-relax@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T160000
+DTEND;TZID=Asia/Calcutta:20261218T200000
+SUMMARY:🌿 [DAY 24] RELAX – Walk / Music / Light Activity
+DESCRIPTION:Mental rest is critical for exam performance. No study. Walk\, listen to music\, relax.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-dinner@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T200000
+DTEND;TZID=Asia/Calcutta:20261218T210000
+SUMMARY:🍽️ Dinner – Eat Healthy & Early
+DESCRIPTION:Eat dinner by 8 PM. Light food. No heavy meals.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-final-rev@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T210000
+DTEND;TZID=Asia/Calcutta:20261218T220000
+SUMMARY:🔄 [DAY 24] Final 1-Hour: Key Formulae & Mnemonics Only
+DESCRIPTION:Only mnemonics and key formulae. No heavy reading. Sleep by 10:30 PM.
+LOCATION:Home Study
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day24-sleep@biswarup
+DTSTART;TZID=Asia/Calcutta:20261218T223000
+DTEND;TZID=Asia/Calcutta:20261219T070000
+SUMMARY:😴 SLEEP WELL – Exam Tomorrow!
+DESCRIPTION:Sleep by 10:30 PM. Wake up 7 AM. Full 8.5 hrs sleep. This is as important as studying.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day25-morning@biswarup
+DTSTART;TZID=Asia/Calcutta:20261219T070000
+DTEND;TZID=Asia/Calcutta:20261219T080000
+SUMMARY:☀️ [EXAM DAY – FRI 19 DEC] Wake Up + Morning Routine
+DESCRIPTION:Wake up 7 AM. Fresh routine. Healthy breakfast. Stay calm.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day25-breakfast@biswarup
+DTSTART;TZID=Asia/Calcutta:20261219T080000
+DTEND;TZID=Asia/Calcutta:20261219T090000
+SUMMARY:🍽️ [EXAM DAY] Healthy Breakfast
+DESCRIPTION:Nutritious breakfast. Avoid heavy food. Keep energy steady.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day25-quick-rev@biswarup
+DTSTART;TZID=Asia/Calcutta:20261219T090000
+DTEND;TZID=Asia/Calcutta:20261219T110000
+SUMMARY:🔄 [EXAM DAY] Last Look – Key Mnemonics Only (2 hrs)
+DESCRIPTION:Just mnemonics and key formulae. Confidence booster. No cramming.
+LOCATION:Home
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day25-travel@biswarup
+DTSTART;TZID=Asia/Calcutta:20261219T110000
+DTEND;TZID=Asia/Calcutta:20261219T130000
+SUMMARY:🚗 [EXAM DAY] Travel to Exam Centre
+DESCRIPTION:Leave early. Reach exam centre at least 1 hour before. Carry all documents.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-day25-wait@biswarup
+DTSTART;TZID=Asia/Calcutta:20261219T130000
+DTEND;TZID=Asia/Calcutta:20261219T150000
+SUMMARY:⏳ [EXAM DAY] Waiting at Centre – Stay Calm
+DESCRIPTION:At exam centre. Breathe. Trust your preparation. You have worked hard for this.
+LOCATION:Exam Centre
+END:VEVENT
+
+BEGIN:VEVENT
+UID:csirnet-exam-main@biswarup
+DTSTART;TZID=Asia/Calcutta:20261219T150000
+DTEND;TZID=Asia/Calcutta:20261219T180000
+SUMMARY:🎓 CSIR UGC DBT NET EXAM – 3:00 PM IST
+DESCRIPTION:THE EXAM. You have prepared for this. Stay calm\, read questions carefully\, attempt all you know first\, manage time. All the best Biswarup! 🌟
+LOCATION:Exam Centre
+END:VEVENT
+
+END:VCALENDAR

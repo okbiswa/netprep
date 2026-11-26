@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="description" content="CSIR UGC DBT NET 2026 — Biswarup's 25-Day Battle Plan">
+<title>CSIR NET Dec 2026 — Battle Plan</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ===== CSS VARIABLES ===== */
+:root[data-theme="dark"]{
+  --bg:#0f0f13;--surface:#1a1a24;--surface2:#22223a;--border:#2d2d4a;
+  --text:#e4e4f0;--text-dim:#8888a8;--accent:#6c5ce7;--accent2:#a29bfe;
+  --green:#00b894;--green-bg:rgba(0,184,148,.13);
+  --yellow:#fdcb6e;--yellow-bg:rgba(253,203,110,.13);
+  --red:#e17055;--red-bg:rgba(225,112,85,.13);
+  --blue:#74b9ff;--blue-bg:rgba(116,185,255,.13);
+  --pink:#fd79a8;--pink-bg:rgba(253,121,168,.13);
+  --shadow:0 4px 20px rgba(0,0,0,.45);
+  --hero-bg:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);
+  --inp-bg:rgba(255,255,255,.05);--inp-border:rgba(255,255,255,.1);
+  --cb-bg:#22223a;--hover:rgba(108,92,231,.07);
+  --today-glow:0 0 0 2px #6c5ce7,0 0 20px rgba(108,92,231,.35);
+}
+:root[data-theme="light"]{
+  --bg:#f0f0f8;--surface:#fff;--surface2:#eaeaf4;--border:#d4d4e8;
+  --text:#1a1a2e;--text-dim:#6060a0;--accent:#5541e0;--accent2:#4433cc;
+  --green:#00836b;--green-bg:rgba(0,131,107,.1);
+  --yellow:#b07a00;--yellow-bg:rgba(176,122,0,.1);
+  --red:#c0392b;--red-bg:rgba(192,57,43,.1);
+  --blue:#1a68c8;--blue-bg:rgba(26,104,200,.1);
+  --pink:#b03060;--pink-bg:rgba(176,48,96,.1);
+  --shadow:0 4px 20px rgba(0,0,0,.1);
+  --hero-bg:linear-gradient(135deg,#dde0ff,#e8d5ff,#c8e0ff);
+  --inp-bg:rgba(0,0,0,.03);--inp-border:rgba(0,0,0,.12);
+  --cb-bg:#eaeaf4;--hover:rgba(85,65,224,.05);
+  --today-glow:0 0 0 2px #5541e0,0 0 20px rgba(85,65,224,.25);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-print-color-adjust:exact;print-color-adjust:exact;transition:background .2s,color .2s;}
+
+/* ===== TOPBAR ===== */
+.topbar{position:sticky;top:0;z-index:999;background:var(--surface);border-bottom:1px solid var(--border);padding:0 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:8px;min-height:52px;}
+.topbar .brand{font-weight:800;font-size:.9em;color:var(--accent2);flex-shrink:0;white-space:nowrap;}
+.topbar .spacer{flex:1;}
+.topbar .countdown-pill{font-family:'JetBrains Mono',monospace;font-size:.75em;font-weight:600;color:var(--red);background:var(--red-bg);padding:4px 10px;border-radius:20px;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:.5px;}
+.theme-btn{cursor:pointer;background:var(--surface2);border:1px solid var(--border);color:var(--text);font-size:.78em;font-weight:600;padding:5px 12px;border-radius:20px;white-space:nowrap;transition:all .2s;flex-shrink:0;}
+.theme-btn:hover{opacity:.8;}
+@media(max-width:600px){.topbar .brand{font-size:.78em;}.topbar .countdown-pill{font-size:.65em;padding:3px 7px;}}
+
+/* ===== SAVE BADGE ===== */
+.save-badge{position:fixed;bottom:16px;right:16px;z-index:9999;background:var(--green);color:#fff;padding:6px 14px;border-radius:20px;font-size:.78em;font-weight:700;opacity:0;transform:translateY(10px);transition:all .3s;pointer-events:none;}
+.save-badge.show{opacity:1;transform:translateY(0);}
+
+/* ===== CONTAINER ===== */
+.container{max-width:1080px;margin:0 auto;padding:20px 16px;}
+
+/* ===== HERO ===== */
+.hero{text-align:center;padding:36px 16px 28px;background:var(--hero-bg);border-radius:16px;margin-bottom:24px;border:1px solid var(--border);box-shadow:var(--shadow);position:relative;overflow:hidden;}
+[data-theme="dark"] .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 30% 50%,rgba(108,92,231,.08),transparent 55%),radial-gradient(circle at 70% 50%,rgba(0,184,148,.05),transparent 55%);}
+.hero h1{font-size:clamp(1.4em,4vw,2.1em);font-weight:900;position:relative;letter-spacing:-.5px;}
+[data-theme="dark"] .hero h1{background:linear-gradient(135deg,#a29bfe,#6c5ce7,#fd79a8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+[data-theme="light"] .hero h1{color:#2d1f8a;}
+.hero .subtitle{font-size:.9em;color:var(--text-dim);margin-top:6px;position:relative;}
+.exam-pill{display:inline-block;margin-top:12px;padding:8px 22px;background:linear-gradient(135deg,var(--red),#c0392b);color:#fff;border-radius:30px;font-weight:700;font-size:.92em;position:relative;animation:pulseAnim 2.5s ease-in-out infinite;}
+@keyframes pulseAnim{0%,100%{box-shadow:0 0 0 0 rgba(225,112,85,.4)}50%{box-shadow:0 0 0 10px rgba(225,112,85,0)}}
+
+/* ===== COUNTDOWN DISPLAY ===== */
+.countdown-display{margin:18px auto 0;max-width:600px;position:relative;}
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+.cd-unit{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:12px 6px;text-align:center;}
+.cd-num{font-family:'JetBrains Mono',monospace;font-size:clamp(1.6em,5vw,2.6em);font-weight:800;color:var(--accent2);font-variant-numeric:tabular-nums;line-height:1.1;}
+.cd-label{font-size:.68em;text-transform:uppercase;letter-spacing:1px;color:var(--text-dim);margin-top:3px;}
+.cd-done{font-size:clamp(.9em,3vw,1.3em);font-weight:700;color:var(--green);padding:16px;text-align:center;}
+
+/* ===== DASHBOARD ===== */
+.dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:24px;}
+.stat-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center;box-shadow:var(--shadow);}
+.stat-card .num{font-size:1.8em;font-weight:800;line-height:1;}
+.stat-card .lbl{font-size:.72em;color:var(--text-dim);margin-top:5px;text-transform:uppercase;letter-spacing:.5px;}
+.c-accent .num{color:var(--accent2)}.c-green .num{color:var(--green)}.c-yellow .num{color:var(--yellow)}.c-red .num{color:var(--red)}.c-blue .num{color:var(--blue)}
+
+/* ===== SECTION HEADERS ===== */
+.sec-hdr{display:flex;align-items:center;gap:10px;margin:28px 0 14px;padding-bottom:9px;border-bottom:2px solid var(--border);}
+.sec-hdr .ico{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.1em;flex-shrink:0;}
+.sec-hdr h2{font-size:1.2em;font-weight:700;color:var(--text);}
+
+/* ===== INFO CARDS ===== */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-bottom:20px;}
+.info-card{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:14px 16px;border-left:4px solid var(--accent);box-shadow:var(--shadow);}
+.info-card h4{font-size:.88em;font-weight:700;margin-bottom:5px;color:var(--accent2);}
+.info-card p{font-size:.8em;color:var(--text-dim);line-height:1.5;}
+
+/* ===== PHASE BANNER ===== */
+.phase-banner{padding:16px 20px;border-radius:12px;margin:28px 0 14px;border:1px solid;display:flex;align-items:center;gap:12px;box-shadow:var(--shadow);}
+.pb-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3em;flex-shrink:0;}
+.phase-banner h3{font-size:1em;font-weight:700;}
+.phase-banner p{font-size:.79em;margin-top:3px;color:var(--text-dim);}
+.pb1{background:rgba(108,92,231,.08);border-color:rgba(108,92,231,.3);}.pb1 h3{color:var(--accent2);}.pb1 .pb-icon{background:rgba(108,92,231,.25);}
+.pb2{background:rgba(0,184,148,.08);border-color:rgba(0,184,148,.3);}.pb2 h3{color:var(--green);}.pb2 .pb-icon{background:rgba(0,184,148,.25);}
+.pb3{background:rgba(253,203,110,.08);border-color:rgba(253,203,110,.3);}.pb3 h3{color:var(--yellow);}.pb3 .pb-icon{background:rgba(253,203,110,.25);}
+.pb4{background:rgba(116,185,255,.08);border-color:rgba(116,185,255,.3);}.pb4 h3{color:var(--blue);}.pb4 .pb-icon{background:rgba(116,185,255,.25);}
+.pb5{background:rgba(225,112,85,.08);border-color:rgba(225,112,85,.3);}.pb5 h3{color:var(--red);}.pb5 .pb-icon{background:rgba(225,112,85,.25);}
+
+/* ===== DAY CARDS ===== */
+.day-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow);transition:box-shadow .2s;}
+.day-card.today{box-shadow:var(--today-glow);}
+.day-hdr{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;cursor:pointer;gap:10px;}
+.day-hdr:hover{background:var(--hover);}
+.day-left{display:flex;align-items:center;gap:12px;min-width:0;}
+.day-num-badge{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1em;flex-shrink:0;}
+.day-titles{min-width:0;}
+.day-name{font-weight:700;font-size:.92em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.day-type{font-size:.72em;color:var(--text-dim);margin-top:1px;}
+.day-right{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+.focus-pill{padding:4px 11px;border-radius:16px;font-size:.7em;font-weight:600;white-space:nowrap;display:none;}
+@media(min-width:600px){.focus-pill{display:block;}}
+.today-tag{background:var(--accent);color:#fff;padding:2px 10px;border-radius:12px;font-size:.68em;font-weight:700;animation:pulseAnim 2s infinite;}
+.arrow{font-size:.7em;color:var(--text-dim);transition:transform .2s;flex-shrink:0;}
+.day-card.collapsed .arrow{transform:rotate(-90deg);}
+.day-body{padding:0 16px 16px;}
+.day-card.collapsed .day-body{display:none;}
+
+/* Phase colors */
+.pf .day-hdr{background:linear-gradient(135deg,rgba(108,92,231,.1),transparent);}
+.pf .day-num-badge{background:rgba(108,92,231,.25);color:var(--accent2);}
+.pf .focus-pill{background:rgba(108,92,231,.18);color:var(--accent2);}
+.pa .day-hdr{background:linear-gradient(135deg,rgba(0,184,148,.1),transparent);}
+.pa .day-num-badge{background:rgba(0,184,148,.25);color:var(--green);}
+.pa .focus-pill{background:rgba(0,184,148,.18);color:var(--green);}
+.pr .day-hdr{background:linear-gradient(135deg,rgba(253,203,110,.1),transparent);}
+.pr .day-num-badge{background:rgba(253,203,110,.25);color:var(--yellow);}
+.pr .focus-pill{background:rgba(253,203,110,.18);color:var(--yellow);}
+.pm .day-hdr{background:linear-gradient(135deg,rgba(116,185,255,.1),transparent);}
+.pm .day-num-badge{background:rgba(116,185,255,.25);color:var(--blue);}
+.pm .focus-pill{background:rgba(116,185,255,.18);color:var(--blue);}
+.pe .day-hdr{background:linear-gradient(135deg,rgba(225,112,85,.1),transparent);}
+.pe .day-num-badge{background:rgba(225,112,85,.25);color:var(--red);}
+.pe .focus-pill{background:rgba(225,112,85,.18);color:var(--red);}
+
+/* ===== SCHEDULE TABLE (mobile-scroll) ===== */
+.tbl-wrap{overflow-x:auto;border-radius:9px;border:1px solid var(--border);margin-bottom:12px;}
+.sch-tbl{width:100%;border-collapse:collapse;font-size:.82em;min-width:480px;}
+.sch-tbl th{background:var(--surface2);padding:7px 10px;text-align:left;font-size:.7em;text-transform:uppercase;letter-spacing:.5px;color:var(--text-dim);font-weight:600;}
+.sch-tbl td{padding:7px 10px;border-top:1px solid var(--border);vertical-align:top;background:var(--surface);}
+.sch-tbl tr:nth-child(even) td{background:var(--surface2);}
+.sch-tbl tr:hover td{background:var(--hover);}
+.ts{font-family:'JetBrains Mono',monospace;font-size:.8em;color:var(--accent2);white-space:nowrap;font-weight:500;}
+.tag{display:inline-block;padding:1px 7px;border-radius:5px;font-size:.7em;font-weight:600;margin-right:3px;vertical-align:middle;}
+.tv{background:rgba(108,92,231,.2);color:var(--accent2);}
+.tp{background:rgba(0,184,148,.2);color:var(--green);}
+.tm{background:rgba(116,185,255,.2);color:var(--blue);}
+.tr2{background:rgba(253,203,110,.2);color:var(--yellow);}
+.tb{background:rgba(255,255,255,.07);color:var(--text-dim);}
+.te{background:rgba(225,112,85,.2);color:var(--red);}
+.ts2{background:rgba(255,255,255,.04);color:var(--text-dim);}
+.ta{background:rgba(253,121,168,.2);color:var(--pink);}
+
+/* ===== ACTIVITY TRACKER (per day) ===== */
+.tracker-block{margin-top:12px;background:var(--surface2);border-radius:9px;padding:12px 14px;border:1px solid var(--border);}
+.tracker-title{font-size:.74em;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--text-dim);margin-bottom:9px;}
+.tracker-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:5px;}
+.cb-row{display:flex;align-items:center;gap:8px;padding:5px 7px;border-radius:7px;cursor:pointer;transition:background .15s;}
+.cb-row:hover{background:var(--hover);}
+.cb-row input{display:none;}
+.cb-box{width:17px;height:17px;border:2px solid var(--border);border-radius:4px;background:var(--cb-bg);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;transition:all .15s;}
+input:checked + .cb-box{background:var(--green);border-color:var(--green);color:#fff;}
+.cb-row input:checked ~ .cb-txt{text-decoration:line-through;color:var(--text-dim);}
+.cb-txt{font-size:.82em;user-select:none;}
+
+/* ===== NOTES AREA ===== */
+.notes-wrap{margin-top:10px;}
+.notes-lbl{font-size:.72em;font-weight:600;text-transform:uppercase;letter-spacing:.5px;color:var(--text-dim);margin-bottom:5px;}
+.notes-ta{width:100%;min-height:55px;background:var(--inp-bg);border:1px solid var(--inp-border);border-radius:8px;padding:8px 11px;color:var(--text);font-family:inherit;font-size:.82em;resize:vertical;outline:none;transition:border .2s;}
+.notes-ta:focus{border-color:var(--accent);}
+.notes-ta::placeholder{color:var(--text-dim);opacity:.65;}
+.note-hint{margin-top:9px;padding:8px 12px;background:var(--inp-bg);border-left:3px solid var(--accent);border-radius:0 7px 7px 0;font-size:.79em;color:var(--text-dim);}
+.note-hint strong{color:var(--accent2);}
+
+/* ===== TRACKER TABLE ===== */
+.trk-wrap{overflow-x:auto;}
+.trk-tbl{width:100%;border-collapse:separate;border-spacing:0;border-radius:11px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);min-width:560px;}
+.trk-tbl th{background:var(--surface2);padding:9px 11px;text-align:left;font-size:.7em;text-transform:uppercase;letter-spacing:.6px;color:var(--text-dim);font-weight:600;}
+.trk-tbl td{padding:7px 11px;border-top:1px solid var(--border);font-size:.82em;background:var(--surface);vertical-align:middle;}
+.trk-tbl tr:nth-child(even) td{background:var(--surface2);}
+.inp{width:100%;background:var(--inp-bg);border:1px solid var(--inp-border);border-radius:6px;padding:3px 7px;color:var(--text);font-family:inherit;font-size:.8em;outline:none;transition:border .2s;}
+.inp:focus{border-color:var(--accent);}
+.inp::placeholder{color:var(--text-dim);opacity:.55;}
+
+/* ===== FOOTER ===== */
+.footer{text-align:center;padding:28px 16px;color:var(--text-dim);font-size:.8em;border-top:1px solid var(--border);margin-top:32px;}
+.footer .quote{font-style:italic;color:var(--accent2);font-size:1.05em;margin-bottom:7px;}
+
+/* ===== MEDIA QUERIES ===== */
+@media(max-width:480px){
+  .container{padding:12px 10px;}
+  .dashboard{grid-template-columns:repeat(2,1fr);}
+  .countdown-grid{gap:7px;}
+  .cd-num{font-size:1.5em;}
+  .info-grid{grid-template-columns:1fr;}
+  .tracker-items{grid-template-columns:1fr;}
+}
+@media print{body{background:#fff;color:#222;}.topbar{position:static;}.save-badge{display:none;}}
+</style>
+</head>
+<body>
+
+<div class="save-badge" id="saveBadge">✓ Saved</div>
+
+<!-- ===== TOPBAR ===== -->
+<div class="topbar">
+  <div class="brand">🧬 CSIR NET Dec 2026</div>
+  <div class="spacer"></div>
+  <div class="countdown-pill" id="cdBar">Loading…</div>
+  <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">☀️ Light</button>
+</div>
+
+<div class="container">
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <h1>🧬 CSIR UGC DBT NET — 25-Day Battle Plan</h1>
+  <div class="subtitle">Life Sciences &amp; Biotechnology • December 2026 • Biswarup Nandi</div>
+  <div class="exam-pill">🎯 EXAM: 19 Dec 2026 at 3:00 PM IST</div>
+  <!-- Countdown Display -->
+  <div class="countdown-display">
+    <div id="cdGrid" class="countdown-grid">
+      <div class="cd-unit"><div class="cd-num" id="cdDays">--</div><div class="cd-label">Days</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cdHrs">--</div><div class="cd-label">Hours</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cdMins">--</div><div class="cd-label">Minutes</div></div>
+      <div class="cd-unit"><div class="cd-num" id="cdSecs">--</div><div class="cd-label">Seconds</div></div>
+    </div>
+    <div id="cdDone" class="cd-done" style="display:none;">Best of Luck for The Exam 🥳</div>
+  </div>
+</div>
+
+<!-- ===== DASHBOARD ===== -->
+<div class="dashboard">
+  <div class="stat-card c-red"><div class="num" id="daysLeft">24</div><div class="lbl">Days Left</div></div>
+  <div class="stat-card c-accent"><div class="num">~290</div><div class="lbl">Videos Left</div></div>
+  <div class="stat-card c-green"><div class="num">~1h</div><div class="lbl">Per Video</div></div>
+  <div class="stat-card c-yellow"><div class="num">10+1</div><div class="lbl">Units+Apt</div></div>
+  <div class="stat-card c-blue"><div class="num">194+</div><div class="lbl">PYQ Videos</div></div>
+</div>
+
+<!-- Speed note -->
+<div style="background:var(--surface);border:1px solid rgba(108,92,231,.35);border-radius:10px;padding:12px 16px;margin-bottom:22px;font-size:.84em;color:var(--text-dim);box-shadow:var(--shadow);">
+  <strong style="color:var(--accent2);">⚡ Realistic Speed Plan:</strong> At <strong style="color:var(--text);">1.75× speed</strong>, each 1-hour lecture = ~34 min watch + ~26 min notes &amp; recall = <strong style="color:var(--text);">~1 hour per video total</strong>. Daily targets are set accordingly — achievable but require focus.
+</div>
+
+<!-- ===== UNIT OVERVIEW ===== -->
+<div class="sec-hdr"><div class="ico" style="background:rgba(108,92,231,.2)">📊</div><h2>Unit Workload Overview</h2></div>
+<div class="tbl-wrap" style="margin-bottom:20px;">
+<table class="sch-tbl" style="min-width:360px;">
+<thead><tr><th>Unit</th><th>Remaining</th><th>Realistic Hrs</th><th>Priority</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><strong>U1 — Biochemistry</strong></td><td>27 videos</td><td>~27h</td><td><span class="tag tv">★★★★★ Core</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_biochem" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U2+U4 — Cell Bio + Signalling</strong></td><td>30 videos</td><td>~30h</td><td><span class="tag tv">★★★★★ Core</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_cellbio" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U3 — Molecular Biology</strong></td><td>21 videos</td><td>~21h</td><td><span class="tag tv">★★★★★ Core</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_molbio" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U4 — Immunology</strong></td><td>10 videos</td><td>~10h</td><td><span class="tag tv">★★★★★ Core</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_immuno" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U5 — Developmental Biology</strong></td><td>26 videos</td><td>~26h</td><td><span class="tag tm">★★★★ High</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_devbio" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U6 — Plant Physiology</strong></td><td>20 videos</td><td>~20h</td><td><span class="tag tm">★★★★ High</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_plantphys" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U7 — Animal Physiology</strong></td><td>29 videos</td><td>~29h</td><td><span class="tag tm">★★★★ High</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_animalphys" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U8 — Inheritance/Genetics</strong></td><td>~20 videos</td><td>~20h</td><td><span class="tag tm">★★★★ High</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_genetics" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U9 — Evolution &amp; Diversity</strong></td><td>~34 videos</td><td>~34h</td><td><span class="tag tm">★★★★ High</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_evo" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U10 — Ecology &amp; Behavioural</strong></td><td>25 videos</td><td>~25h</td><td><span class="tag tv">★★★★★ Core</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_ecology" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>U13&amp;14 — Methods in Biology</strong></td><td>38 videos</td><td>~38h</td><td><span class="tag tm">★★★★ High</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_methods" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+<tr><td><strong>General Aptitude</strong></td><td>17 videos</td><td>~17h</td><td><span class="tag tv">★★★★★ Core</span></td><td><label class="cb-row" style="display:inline-flex;"><input type="checkbox" id="unit_apt" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Done</span></label></td></tr>
+</tbody>
+</table>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- PHASE 1 BANNER -->
+<!-- ================================================================ -->
+<div class="phase-banner pb1">
+  <div class="pb-icon">🏗️</div>
+  <div><h3>PHASE 1 — Foundation Units (Nov 25 – Dec 1)</h3>
+  <p>Biochemistry finish → Molecular Biology → Cell Biology + Signalling → Immunology → Genetics → start Methods. These 6 units = 70% of exam paper.</p></div>
+</div>
+
+<!-- ===== DAY 1: Tue Nov 25 — HOLIDAY ===== -->
+<div class="day-card pf" id="day1">
+  <div class="day-hdr" onclick="toggleDay('day1')">
+    <div class="day-left">
+      <div class="day-num-badge">01</div>
+      <div class="day-titles">
+        <div class="day-name">Tuesday, 25 Nov 2026 <span class="today-tag" style="display:none;" id="todayTag_day1">TODAY</span></div>
+        <div class="day-type">🎉 HOLIDAY — Full Study Day (16h available)</div>
+      </div>
+    </div>
+    <div class="day-right"><div class="focus-pill">Biochemistry (8 videos)</div><div class="arrow">▼</div></div>
+  </div>
+  <div class="day-body">
+    <div class="tbl-wrap">
+    <table class="sch-tbl">
+    <thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead>
+    <tbody>
+      <tr><td class="ts">6:00–6:30</td><td><span class="tag tb">🌅 Morning</span></td><td>Wake, freshen, light breakfast</td></tr>
+      <tr><td class="ts">6:30–10:30</td><td><span class="tag tv">📹 Biochemistry</span></td><td>Videos 12–15: DNA/RNA structure, Protein structure, Amino acids — 1h each with active notes</td></tr>
+      <tr><td class="ts">10:30–11:00</td><td><span class="tag tb">☕ Break</span></td><td>Snack + walk + freshen up</td></tr>
+      <tr><td class="ts">11:00–13:00</td><td><span class="tag tv">📹 Biochemistry</span></td><td>Videos 16–17: Enzymes, Enzyme kinetics (Km, Vmax, inhibition)</td></tr>
+      <tr><td class="ts">13:00–14:00</td><td><span class="tag tb">🍛 Lunch</span></td><td>Proper meal + rest</td></tr>
+      <tr><td class="ts">14:00–16:00</td><td><span class="tag tv">📹 Biochemistry</span></td><td>Videos 18–19: Carbohydrates, Lipids + membrane biochemistry</td></tr>
+      <tr><td class="ts">16:00–16:20</td><td><span class="tag tb">🫖 Tea</span></td><td>Short break</td></tr>
+      <tr><td class="ts">16:20–18:20</td><td><span class="tag tv">📹 Biochemistry</span></td><td>Videos 20–21: Glycolysis, TCA cycle (most asked in PYQ — learn inhibitors!)</td></tr>
+      <tr><td class="ts">18:20–18:40</td><td><span class="tag tb">🚶 Walk</span></td><td>Fresh air, rest eyes</td></tr>
+      <tr><td class="ts">18:40–20:40</td><td><span class="tag tv">📹 Biochemistry</span></td><td>Videos 22–23: ETC + oxidative phosphorylation, β-oxidation</td></tr>
+      <tr><td class="ts">20:40–21:20</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner + relax</td></tr>
+      <tr><td class="ts">21:20–23:20</td><td><span class="tag tp">📝 PYQ</span> Biochem</td><td>Solve Biochem PYQs 2022–2026 (focus: enzyme kinetics, TCA inhibitors, metabolism)</td></tr>
+      <tr><td class="ts">23:20–01:00</td><td><span class="tag tr2">🔁 Recall</span></td><td>Write from memory: Km formula, TCA intermediates, ETC complexes</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY 5h minimum</td></tr>
+    </tbody></table>
+    </div>
+    <div class="tracker-block">
+      <div class="tracker-title">✅ Day 1 Progress Tracker — tick off each task as you complete it</div>
+      <div class="tracker-items">
+        <label class="cb-row"><input type="checkbox" id="d1_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Videos 12–15 watched (Biochem basics)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d1_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Videos 16–17: Enzymes + kinetics</span></label>
+        <label class="cb-row"><input type="checkbox" id="d1_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Videos 18–19: Carbs + Lipids</span></label>
+        <label class="cb-row"><input type="checkbox" id="d1_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Videos 20–21: Glycolysis + TCA cycle</span></label>
+        <label class="cb-row"><input type="checkbox" id="d1_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Videos 22–23: ETC + β-oxidation</span></label>
+        <label class="cb-row"><input type="checkbox" id="d1_6" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 Biochem PYQs (2022–2026) solved</span></label>
+        <label class="cb-row"><input type="checkbox" id="d1_7" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">🔁 Active recall notes written</span></label>
+        <label class="cb-row"><input type="checkbox" id="d1_8" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+      </div>
+    </div>
+    <div class="notes-wrap">
+      <div class="notes-lbl">📝 My notes for Day 1</div>
+      <textarea class="notes-ta" id="n_day1" placeholder="What you studied, doubts to revisit, how many videos done, anything you want to remember…"></textarea>
+    </div>
+    <div class="note-hint"><strong>🎯 Target:</strong> 8 Biochem videos done (19/38 total). PYQs solved. 23h total study day target.</div>
+  </div>
+</div>
+
+<!-- DAY 2: Wed Nov 26 -->
+<div class="day-card pf" id="day2">
+  <div class="day-hdr" onclick="toggleDay('day2')">
+    <div class="day-left"><div class="day-num-badge">02</div>
+      <div class="day-titles">
+        <div class="day-name">Wednesday, 26 Nov 2026 <span class="today-tag" style="display:none;" id="todayTag_day2">TODAY</span></div>
+        <div class="day-type">🏫 College Day — Classes/Lab 10–6 PM</div>
+      </div></div>
+    <div class="day-right"><div class="focus-pill">Biochem cont. + Mol Bio start</div><div class="arrow">▼</div></div>
+  </div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–9:30</td><td><span class="tag tv">📹 Biochemistry</span></td><td>Videos 24–26: Amino acid catabolism, Purine/Pyrimidine metabolism, Nucleotide synthesis</td></tr>
+      <tr><td class="ts">9:30–10:00</td><td><span class="tag tb">🚶 Commute</span></td><td>Travel to campus</td></tr>
+      <tr><td class="ts">10:00–12:00</td><td>🏫 College</td><td>Classes / Lab</td></tr>
+      <tr><td class="ts">12:00–14:00</td><td><span class="tag tv">📹 Biochem</span> (gap)</td><td>College gap — Videos 27–28: Vitamins, Coenzymes + quick PYQ practice on phone</td></tr>
+      <tr><td class="ts">14:00–18:00</td><td>🏫 College</td><td>Classes / Lab</td></tr>
+      <tr><td class="ts">18:00–18:30</td><td><span class="tag tb">🚶 Return</span></td><td>Return home, wash up</td></tr>
+      <tr><td class="ts">18:30–21:30</td><td><span class="tag tv">📹 Biochem → Mol Bio</span></td><td>Videos 29–31 Biochem + Mol Bio Video 1–2: DNA structure recap, Replication machinery (replisome)</td></tr>
+      <tr><td class="ts">21:30–22:00</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">22:00–01:00</td><td><span class="tag tv">📹 Mol Bio</span></td><td>Mol Bio Videos 3–5: Prokaryotic + eukaryotic replication, Repair mechanisms (BER/NER/MMR)</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block">
+      <div class="tracker-title">✅ Day 2 Progress Tracker</div>
+      <div class="tracker-items">
+        <label class="cb-row"><input type="checkbox" id="d2_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Biochem Videos 24–26 (morning)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d2_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Biochem Videos 27–28 (college gap)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d2_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Biochem 29–31 + Mol Bio 1–2 (evening)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d2_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Mol Bio Videos 3–5 (night)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d2_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 PYQ practice in college gap</span></label>
+        <label class="cb-row"><input type="checkbox" id="d2_6" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+      </div>
+    </div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 My notes for Day 2</div>
+    <textarea class="notes-ta" id="n_day2" placeholder="Your notes here…"></textarea></div>
+    <div class="note-hint"><strong>🎯 Target:</strong> Biochem 31/38. Mol Bio 5/21 started.</div>
+  </div>
+</div>
+
+<!-- DAY 3: Thu Nov 27 -->
+<div class="day-card pf" id="day3">
+  <div class="day-hdr" onclick="toggleDay('day3')">
+    <div class="day-left"><div class="day-num-badge">03</div>
+      <div class="day-titles">
+        <div class="day-name">Thursday, 27 Nov 2026 <span class="today-tag" style="display:none;" id="todayTag_day3">TODAY</span></div>
+        <div class="day-type">🏫 College Day</div>
+      </div></div>
+    <div class="day-right"><div class="focus-pill">Biochem FINISH ✅</div><div class="arrow">▼</div></div>
+  </div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–9:30</td><td><span class="tag tv">📹 Biochem Finish</span></td><td>Videos 32–38: Vitamins recap, Integration of metabolism, Bioenergetics summary — DONE! ✅</td></tr>
+      <tr><td class="ts">10:00–18:00</td><td>🏫 College</td><td>Use 2h gap: Mol Bio Videos 6–7 on phone (Transcription, sigma factors)</td></tr>
+      <tr><td class="ts">18:30–21:30</td><td><span class="tag tv">📹 Mol Bio</span></td><td>Videos 8–10: Eukaryotic transcription, RNA pol types, Rho-dependent/independent termination</td></tr>
+      <tr><td class="ts">21:30–22:00</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">22:00–01:00</td><td><span class="tag tp">📝 PYQ</span> + <span class="tag tv">📹</span></td><td>Biochemistry full PYQs (2025–2026) + Mol Bio Videos 11–12: RNA processing, Splicing, miRNA</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block">
+      <div class="tracker-title">✅ Day 3 Progress Tracker</div>
+      <div class="tracker-items">
+        <label class="cb-row"><input type="checkbox" id="d3_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Biochemistry ALL 38 videos COMPLETE ✅</span></label>
+        <label class="cb-row"><input type="checkbox" id="d3_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Mol Bio 6–7 (college gap)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d3_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Mol Bio 8–10 (evening)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d3_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 Biochemistry PYQs (2025–2026) done</span></label>
+        <label class="cb-row"><input type="checkbox" id="d3_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Mol Bio 11–12 (night)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d3_6" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+      </div>
+    </div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 My notes for Day 3</div>
+    <textarea class="notes-ta" id="n_day3" placeholder="Your notes here…"></textarea></div>
+    <div class="note-hint"><strong>🎯 BIOCHEMISTRY UNIT 1 COMPLETE ✅</strong> — Mol Bio 12/21 done.</div>
+  </div>
+</div>
+
+<!-- DAY 4: Fri Nov 28 -->
+<div class="day-card pf" id="day4">
+  <div class="day-hdr" onclick="toggleDay('day4')">
+    <div class="day-left"><div class="day-num-badge">04</div>
+      <div class="day-titles">
+        <div class="day-name">Friday, 28 Nov 2026 <span class="today-tag" style="display:none;" id="todayTag_day4">TODAY</span></div>
+        <div class="day-type">🏫 College Day</div>
+      </div></div>
+    <div class="day-right"><div class="focus-pill">Mol Bio FINISH ✅ + Cell Bio</div><div class="arrow">▼</div></div>
+  </div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–9:30</td><td><span class="tag tv">📹 Mol Bio Finish</span></td><td>Videos 13–21: Translation, ribosomes, post-translational modification, protein degradation — DONE! ✅</td></tr>
+      <tr><td class="ts">10:00–18:00</td><td>🏫 College</td><td>Gap: Mol Bio PYQs (2022–2024) on phone</td></tr>
+      <tr><td class="ts">18:30–21:30</td><td><span class="tag tv">📹 Cell Bio</span></td><td>Cell Bio Videos 1–3: Membrane structure, Organelles, Nucleus + ER/Golgi</td></tr>
+      <tr><td class="ts">21:30–22:00</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">22:00–01:00</td><td><span class="tag tv">📹 Cell Bio</span></td><td>Videos 4–6: Cytoskeleton, Cell cycle (CDK-cyclins, checkpoints), Mitosis/Meiosis</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block">
+      <div class="tracker-title">✅ Day 4 Progress Tracker</div>
+      <div class="tracker-items">
+        <label class="cb-row"><input type="checkbox" id="d4_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Molecular Biology ALL 21 videos COMPLETE ✅</span></label>
+        <label class="cb-row"><input type="checkbox" id="d4_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 Mol Bio PYQs done (college gap)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d4_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Cell Bio Videos 1–3 (membrane, organelles)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d4_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Cell Bio Videos 4–6 (cell cycle)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d4_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+      </div>
+    </div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 My notes for Day 4</div>
+    <textarea class="notes-ta" id="n_day4" placeholder="Your notes here…"></textarea></div>
+    <div class="note-hint"><strong>🎯 MOLECULAR BIOLOGY U3 COMPLETE ✅</strong> — Cell Bio 6/30 started.</div>
+  </div>
+</div>
+
+<!-- DAY 5: Sat Nov 29 — FREE -->
+<div class="day-card pf" id="day5">
+  <div class="day-hdr" onclick="toggleDay('day5')">
+    <div class="day-left"><div class="day-num-badge">05</div>
+      <div class="day-titles">
+        <div class="day-name">Saturday, 29 Nov 2026 <span class="today-tag" style="display:none;" id="todayTag_day5">TODAY</span></div>
+        <div class="day-type">🏠 FREE DAY — Full Study (16h available)</div>
+      </div></div>
+    <div class="day-right"><div class="focus-pill">Cell Biology Marathon (10 videos)</div><div class="arrow">▼</div></div>
+  </div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–10:00</td><td><span class="tag tv">📹 Cell Bio</span></td><td>Videos 7–10: ECM, Cell adhesion, Tight/gap junctions, Endocytosis</td></tr>
+      <tr><td class="ts">10:00–10:30</td><td><span class="tag tb">☕ Break</span></td><td>Break</td></tr>
+      <tr><td class="ts">10:30–14:00</td><td><span class="tag tv">📹 Cell Bio</span></td><td>Videos 11–13: Vesicular traffic, Protein sorting (KDEL/NLS/signal peptide), Autophagy</td></tr>
+      <tr><td class="ts">14:00–14:45</td><td><span class="tag tb">🍛 Lunch</span></td><td>Proper meal</td></tr>
+      <tr><td class="ts">14:45–18:00</td><td><span class="tag tv">📹 Cell Signalling</span></td><td>Signalling Videos 1–3: GPCR, RTK, cAMP/IP3 cascades, PI3K/AKT/PTEN, NF-κB</td></tr>
+      <tr><td class="ts">18:00–18:30</td><td><span class="tag tb">🫖 Break</span></td><td>Break</td></tr>
+      <tr><td class="ts">18:30–21:00</td><td><span class="tag tv">📹 Cell Signalling</span></td><td>Signalling Videos 4–6: JAK-STAT, Wnt/β-catenin, Notch, Hedgehog pathways</td></tr>
+      <tr><td class="ts">21:00–21:40</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">21:40–01:00</td><td><span class="tag tp">📝 PYQ</span> Cell Bio</td><td>Cell Bio PYQs 5 years (cell cycle, protein sorting, vesicular traffic — very high frequency in Part C)</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block">
+      <div class="tracker-title">✅ Day 5 Progress Tracker</div>
+      <div class="tracker-items">
+        <label class="cb-row"><input type="checkbox" id="d5_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Cell Bio Videos 7–10 (ECM, endocytosis)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d5_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Cell Bio Videos 11–13 (vesicular traffic)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d5_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Signalling Videos 1–3 (GPCR, RTK, cAMP)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d5_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Signalling Videos 4–6 (JAK-STAT, Wnt, Notch)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d5_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 Cell Bio PYQs (5 years) solved</span></label>
+        <label class="cb-row"><input type="checkbox" id="d5_6" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+      </div>
+    </div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 My notes for Day 5</div>
+    <textarea class="notes-ta" id="n_day5" placeholder="Your notes here…"></textarea></div>
+    <div class="note-hint"><strong>🎯 Target:</strong> Cell Bio 13/30 + Signalling 6/remaining done. PYQs done.</div>
+  </div>
+</div>
+
+<!-- DAY 6: Sun Nov 30 — FREE -->
+<div class="day-card pf" id="day6">
+  <div class="day-hdr" onclick="toggleDay('day6')">
+    <div class="day-left"><div class="day-num-badge">06</div>
+      <div class="day-titles">
+        <div class="day-name">Sunday, 30 Nov 2026 <span class="today-tag" style="display:none;" id="todayTag_day6">TODAY</span></div>
+        <div class="day-type">🏠 FREE DAY — Full Study (16h available)</div>
+      </div></div>
+    <div class="day-right"><div class="focus-pill">Cell Bio FINISH + Immunology Start</div><div class="arrow">▼</div></div>
+  </div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–10:00</td><td><span class="tag tv">📹 Cell Bio Finish</span></td><td>Videos 14–17: Apoptosis, Cancer biology, DNA damage response, Chromatin/Telomeres — DONE! ✅</td></tr>
+      <tr><td class="ts">10:00–13:00</td><td><span class="tag tv">📹 Cell Bio remaining</span></td><td>Videos 18–22: Membrane transport, Ion channels, Remaining signalling — COMPLETE ✅</td></tr>
+      <tr><td class="ts">13:00–14:00</td><td><span class="tag tb">🍛 Lunch</span></td><td>Lunch + rest</td></tr>
+      <tr><td class="ts">14:00–17:00</td><td><span class="tag tp">📝 PYQ</span> Cell Bio + Signalling</td><td>Solve Cell Bio + Signalling PYQs (Part C focus — 83 Part-B + signalling questions are very common)</td></tr>
+      <tr><td class="ts">17:00–17:30</td><td><span class="tag tb">🫖 Break</span></td><td>Break</td></tr>
+      <tr><td class="ts">17:30–21:00</td><td><span class="tag tv">📹 Immunology</span></td><td>Videos 1–3: Innate immunity, PAMPs/PRRs, TLRs, Complement, NK cells, Adaptive immunity overview</td></tr>
+      <tr><td class="ts">21:00–21:40</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">21:40–01:00</td><td><span class="tag tv">📹 Immunology</span></td><td>Videos 4–5: B cells, antibody structure (Fab/Fc), isotypes (IgM first rule!), class switching</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block">
+      <div class="tracker-title">✅ Day 6 Progress Tracker</div>
+      <div class="tracker-items">
+        <label class="cb-row"><input type="checkbox" id="d6_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Cell Bio ALL 30 videos COMPLETE ✅</span></label>
+        <label class="cb-row"><input type="checkbox" id="d6_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 Cell Bio + Signalling PYQs done</span></label>
+        <label class="cb-row"><input type="checkbox" id="d6_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Immunology Videos 1–3 (innate immunity)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d6_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Immunology Videos 4–5 (B cells, antibodies)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d6_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+      </div>
+    </div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 My notes for Day 6</div>
+    <textarea class="notes-ta" id="n_day6" placeholder="Your notes here…"></textarea></div>
+    <div class="note-hint"><strong>🎯 CELL BIOLOGY U2+U4 COMPLETE ✅</strong> — Immunology 5/10 done.</div>
+  </div>
+</div>
+
+<!-- DAY 7: Mon Dec 1 — COLLEGE -->
+<div class="day-card pf" id="day7">
+  <div class="day-hdr" onclick="toggleDay('day7')">
+    <div class="day-left"><div class="day-num-badge">07</div>
+      <div class="day-titles">
+        <div class="day-name">Monday, 1 Dec 2026 <span class="today-tag" style="display:none;" id="todayTag_day7">TODAY</span></div>
+        <div class="day-type">🏫 College Day</div>
+      </div></div>
+    <div class="day-right"><div class="focus-pill">Immunology FINISH + Genetics</div><div class="arrow">▼</div></div>
+  </div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–9:30</td><td><span class="tag tv">📹 Immunology</span></td><td>Videos 6–8: T cell activation, MHC I &amp; II, TCR, Costimulation, Hypersensitivity types I–IV</td></tr>
+      <tr><td class="ts">10:00–18:00</td><td>🏫 College</td><td>Gap: Immunology Videos 9–10 (Vaccines, immunotechniques overview) on phone</td></tr>
+      <tr><td class="ts">18:30–21:00</td><td><span class="tag tp">📝 PYQ</span> Immunology</td><td>Solve Immunology PYQs (5 years — MHC questions, antibody types, vaccine types very frequent!)</td></tr>
+      <tr><td class="ts">21:00–21:40</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">21:40–01:00</td><td><span class="tag tv">📹 Genetics</span></td><td>Genetics Videos 1–3: Mendelian genetics, Modified ratios (9:7, 15:1, 9:6:1), Penetrance, Epistasis</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block">
+      <div class="tracker-title">✅ Day 7 Progress Tracker</div>
+      <div class="tracker-items">
+        <label class="cb-row"><input type="checkbox" id="d7_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Immunology Videos 6–8 (T cells, MHC)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d7_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Immunology Videos 9–10 (college gap)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d7_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Immunology ALL 10 videos COMPLETE ✅</span></label>
+        <label class="cb-row"><input type="checkbox" id="d7_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 Immunology PYQs (5 years) done</span></label>
+        <label class="cb-row"><input type="checkbox" id="d7_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Genetics Videos 1–3 (Mendelian)</span></label>
+        <label class="cb-row"><input type="checkbox" id="d7_6" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+      </div>
+    </div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 My notes for Day 7</div>
+    <textarea class="notes-ta" id="n_day7" placeholder="Your notes here…"></textarea></div>
+    <div class="note-hint"><strong>🎯 IMMUNOLOGY COMPLETE ✅</strong> — Genetics 3/20 started.</div>
+  </div>
+</div>
+
+<!-- ================================================================ -->
+<!-- PHASE 2 BANNER -->
+<!-- ================================================================ -->
+<div class="phase-banner pb2">
+  <div class="pb-icon">🌿</div>
+  <div><h3>PHASE 2 — Additional Units + Deep PYQ (Dec 2 – Dec 9)</h3>
+  <p>Genetics (20) → Methods in Biology (38) → Dev Bio (26) → Plant Physio (20) → Animal Physio (29) → Ecology (25) → Evolution+Diversity (34) → Aptitude (17). PYQs after each unit.</p></div>
+</div>
+
+<!-- Days 8–17 (condensed but with full trackers) -->
+<div class="day-card pa" id="day8">
+  <div class="day-hdr" onclick="toggleDay('day8')"><div class="day-left"><div class="day-num-badge">08</div><div class="day-titles"><div class="day-name">Tuesday, 2 Dec 2026 <span class="today-tag" style="display:none;" id="todayTag_day8">TODAY</span></div><div class="day-type">🏫 College Day</div></div></div><div class="day-right"><div class="focus-pill">Genetics Sprint</div><div class="arrow">▼</div></div></div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–9:30</td><td><span class="tag tv">📹 Genetics</span></td><td>Videos 4–6: Linkage mapping, 3-point crosses, Interference, Tetrad analysis (second-division segregation)</td></tr>
+      <tr><td class="ts">10:00–18:00</td><td>🏫 College</td><td>Gap: Videos 7–8 (Gene interaction, Extranuclear inheritance)</td></tr>
+      <tr><td class="ts">18:30–21:30</td><td><span class="tag tv">📹 Genetics</span></td><td>Videos 9–11: Sex-linked inheritance, Pedigree analysis, Mutation types</td></tr>
+      <tr><td class="ts">21:30–22:00</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">22:00–01:00</td><td><span class="tag tp">📝 PYQ</span> + <span class="tag tv">📹</span></td><td>Genetics PYQs (linkage ratios) + Videos 12–13: Population genetics (HWE, drift, selection)</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block"><div class="tracker-title">✅ Day 8 Progress Tracker</div><div class="tracker-items">
+      <label class="cb-row"><input type="checkbox" id="d8_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Genetics 4–6 (linkage, 3-point crosses)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d8_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Genetics 7–8 (college gap)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d8_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Genetics 9–11 (evening)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d8_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📝 Genetics PYQs done</span></label>
+      <label class="cb-row"><input type="checkbox" id="d8_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Genetics 12–13 (population genetics)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d8_6" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+    </div></div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 Notes for Day 8</div><textarea class="notes-ta" id="n_day8" placeholder="Your notes…"></textarea></div>
+    <div class="note-hint"><strong>🎯 Target:</strong> Genetics 13/20 done.</div>
+  </div>
+</div>
+
+<div class="day-card pa" id="day9">
+  <div class="day-hdr" onclick="toggleDay('day9')"><div class="day-left"><div class="day-num-badge">09</div><div class="day-titles"><div class="day-name">Wednesday, 3 Dec 2026 <span class="today-tag" style="display:none;" id="todayTag_day9">TODAY</span></div><div class="day-type">🏫 College Day</div></div></div><div class="day-right"><div class="focus-pill">Genetics FINISH + Methods Start</div><div class="arrow">▼</div></div></div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:100px">Time</th><th style="width:170px">Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">6:00–9:30</td><td><span class="tag tv">📹 Genetics Finish</span></td><td>Videos 14–20: Recombination, Molecular markers, QTL analysis, Chromosome aberrations — DONE! ✅</td></tr>
+      <tr><td class="ts">10:00–18:00</td><td>🏫 College</td><td>Gap: Methods Videos 1–2 (Gel electrophoresis, Blotting overview)</td></tr>
+      <tr><td class="ts">18:30–21:30</td><td><span class="tag tv">📹 Methods</span></td><td>Videos 3–5: PCR (all types), Restriction mapping, Cloning vectors, cDNA libraries</td></tr>
+      <tr><td class="ts">21:30–22:00</td><td><span class="tag tb">🍽️ Dinner</span></td><td>Dinner</td></tr>
+      <tr><td class="ts">22:00–01:00</td><td><span class="tag tv">📹 Methods</span></td><td>Videos 6–8: Microscopy (all types), Centrifugation techniques, Chromatography</td></tr>
+      <tr><td class="ts">01:00–06:00</td><td><span class="tag ts2">😴 Sleep</span></td><td>MANDATORY</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block"><div class="tracker-title">✅ Day 9 Progress Tracker</div><div class="tracker-items">
+      <label class="cb-row"><input type="checkbox" id="d9_1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Genetics ALL 20 videos COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d9_2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Methods 1–2 (college gap)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d9_3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Methods 3–5 (PCR, cloning)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d9_4" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">📹 Methods 6–8 (microscopy, chromatography)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d9_5" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 1 AM</span></label>
+    </div></div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 Notes for Day 9</div><textarea class="notes-ta" id="n_day9" placeholder="Your notes…"></textarea></div>
+    <div class="note-hint"><strong>🎯 GENETICS U8 COMPLETE ✅</strong> — Methods 8/38 started.</div>
+  </div>
+</div>
+
+<!-- Days 10-17 as a summary with trackers -->
+<div class="day-card pa" id="day10_17">
+  <div class="day-hdr" onclick="toggleDay('day10_17')"><div class="day-left"><div class="day-num-badge">10–17</div><div class="day-titles"><div class="day-name">Thu 4 Dec – Thu 11 Dec 2026 <span class="today-tag" style="display:none;" id="todayTag_day10_17">TODAY</span></div><div class="day-type">🏫 College + End-Sem Exams (BT courses)</div></div></div><div class="day-right"><div class="focus-pill">Methods+DevBio+Ecology+Plant+Animal Phys</div><div class="arrow">▼</div></div></div>
+  <div class="day-body">
+    <div class="note-hint" style="margin-bottom:12px;"><strong>📋 Daily Pattern (all 8 days):</strong> Morning 6–9:30 → videos (3h). College 10–6 (use 2h gap for videos/PYQ). Evening 18:30–21:30 → videos. Night 22–01 → PYQ + more videos. Sleep 01–06.</div>
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th>Date</th><th>Day Type</th><th>Focus</th><th>Target</th></tr></thead><tbody>
+      <tr><td class="ts">Dec 4 (Thu)</td><td>🏫 College</td><td><span class="tag tv">📹</span> Methods Videos 9–19 (Spectroscopy, ELISA, Western, FACS)</td><td>Methods 19/38</td></tr>
+      <tr><td class="ts">Dec 5 (Fri)</td><td>🏫 College + End-Sem</td><td><span class="tag tv">📹</span> Methods 20–28 + <span class="tag te">📚</span> End-Sem prep (BT courses)</td><td>Methods 28/38</td></tr>
+      <tr><td class="ts">Dec 6 (Sat)</td><td>🏠 FREE DAY</td><td><span class="tag tv">📹</span> Methods 29–38 FINISH ✅ + Dev Bio 1–4</td><td>Methods DONE ✅</td></tr>
+      <tr><td class="ts">Dec 7 (Sun)</td><td>🏠 FREE DAY</td><td><span class="tag tv">📹</span> Dev Bio 5–17 + PYQs</td><td>Dev Bio 17/26</td></tr>
+      <tr><td class="ts">Dec 8 (Mon)</td><td>🏫 College + End-Sem</td><td><span class="tag tv">📹</span> Dev Bio 18–26 FINISH ✅ + Ecology 1–3</td><td>Dev Bio DONE ✅</td></tr>
+      <tr><td class="ts">Dec 9 (Tue)</td><td>🏫 College + End-Sem</td><td><span class="tag tv">📹</span> Ecology 4–12 (succession, NPP, biogeochem)</td><td>Ecology 12/25</td></tr>
+      <tr><td class="ts">Dec 10 (Wed)</td><td>🏫 College + End-Sem</td><td><span class="tag tv">📹</span> Ecology 13–25 FINISH ✅ + PYQs</td><td>Ecology DONE ✅</td></tr>
+      <tr><td class="ts">Dec 11 (Thu)</td><td>🏫 College + End-Sem</td><td><span class="tag tv">📹</span> Plant Phys 1–10 (Photosyn, water, minerals)</td><td>Plant Phys 10/20</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block"><div class="tracker-title">✅ Days 10–17 Progress Tracker — check off when done</div><div class="tracker-items">
+      <label class="cb-row"><input type="checkbox" id="d10_meth1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 4: Methods 9–19 (spectroscopy, ELISA)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d11_meth2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 5: Methods 20–28 + End-Sem prep</span></label>
+      <label class="cb-row"><input type="checkbox" id="d12_meth3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 6: Methods 29–38 ALL COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d12_devbio1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 6: Dev Bio 1–4 (gametogenesis, fertilization)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d12_meth_pyq" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 6: Methods PYQs solved ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d13_devbio2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 7: Dev Bio 5–17 (gastrulation, Drosophila)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d13_devbio_pyq" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 7: Dev Bio PYQs solved</span></label>
+      <label class="cb-row"><input type="checkbox" id="d14_devbio3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 8: Dev Bio 18–26 ALL COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d14_eco1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 8: Ecology 1–3 started</span></label>
+      <label class="cb-row"><input type="checkbox" id="d15_eco2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 9: Ecology 4–12 (succession, NPP)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d16_eco3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 10: Ecology 13–25 ALL COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d16_eco_pyq" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 10: Ecology PYQs solved ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d17_plant1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Dec 11: Plant Phys 1–10 (photosynthesis)</span></label>
+    </div></div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 Notes for Dec 4–11</div>
+    <textarea class="notes-ta" id="n_day10_17" placeholder="Dec 4: ___&#10;Dec 5: ___ (End-sem exam: ___)&#10;Dec 6: ___&#10;Dec 7: ___&#10;Dec 8: ___ (End-sem exam: ___)&#10;Dec 9: ___&#10;Dec 10: ___&#10;Dec 11: ___"></textarea></div>
+    <div class="note-hint"><strong>💡 Key:</strong> Your BT end-sem courses (BT 223, 210, 224, 279, 282, 229) ARE NET material — studying for them is studying for NET! Use NET notes for end-sem prep.</div>
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- PHASE 3 BANNER -->
+<!-- ================================================================ -->
+<div class="phase-banner pb3">
+  <div class="pb-icon">🔄</div>
+  <div><h3>PHASE 3 — Remaining Units + First Mocks (Dec 12 – Dec 15)</h3>
+  <p>Plant Phys finish → Animal Physio → Evolution+Diversity → Aptitude. Mock #1 on Sat Dec 13. PYQ revision daily.</p></div>
+</div>
+
+<div class="day-card pr" id="day18_21">
+  <div class="day-hdr" onclick="toggleDay('day18_21')"><div class="day-left"><div class="day-num-badge">18–21</div><div class="day-titles"><div class="day-name">Fri 12 – Mon 15 Dec 2026 <span class="today-tag" style="display:none;" id="todayTag_day18_21">TODAY</span></div><div class="day-type">🏫 Fri College | 🏠 Sat–Sun Free | 🏫 Mon College</div></div></div><div class="day-right"><div class="focus-pill">Plant+Animal Phys + Evo + Mock #1</div><div class="arrow">▼</div></div></div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th>Date</th><th>Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">Dec 12 (Fri)</td><td><span class="tag tv">📹</span> Plant Phys Finish</td><td>Morning: Plant Phys 11–20 FINISH ✅. College gap: PYQs. Evening: Animal Phys 1–5 start</td></tr>
+      <tr><td class="ts">Dec 13 (Sat)</td><td><span class="tag tm">🎯 MOCK #1</span> + Animal Phys</td><td>6–9: MOCK TEST #1 (full 3h). 9–11: Error analysis. 11–18: Animal Phys 6–13. Night: PYQs</td></tr>
+      <tr><td class="ts">Dec 14 (Sun)</td><td><span class="tag tv">📹</span> Animal Phys Finish + Evo</td><td>Animal Phys 14–29 FINISH ✅ + PYQs + Evolution Videos 1–4</td></tr>
+      <tr><td class="ts">Dec 15 (Mon)</td><td><span class="tag tv">📹</span> Evolution + Diversity</td><td>Morning: Evo 5–10. College gap: Diversity 1–2. Evening: Diversity 3–8. Night: Aptitude 1–5</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block"><div class="tracker-title">✅ Days 18–21 Progress Tracker</div><div class="tracker-items">
+      <label class="cb-row"><input type="checkbox" id="d18_plant" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Plant Phys ALL 20 videos COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d18_plant_pyq" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Plant Phys PYQs solved</span></label>
+      <label class="cb-row"><input type="checkbox" id="d19_mock1" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">🎯 MOCK TEST #1 attempted (3h full)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d19_mock1_analysis" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Mock #1 error analysis done</span></label>
+      <label class="cb-row"><input type="checkbox" id="d20_animal" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Animal Phys ALL 29 videos COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d20_animal_pyq" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Animal Phys PYQs solved</span></label>
+      <label class="cb-row"><input type="checkbox" id="d21_evo" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Evolution Videos 1–10 done</span></label>
+      <label class="cb-row"><input type="checkbox" id="d21_diversity" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Diversity Videos 1–8 done</span></label>
+      <label class="cb-row"><input type="checkbox" id="d21_apt" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Aptitude Videos 1–5 started</span></label>
+    </div></div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 Notes + Mock #1 Score</div>
+    <textarea class="notes-ta" id="n_day18_21" placeholder="Mock #1 Score: Part A ___/30 | Part B ___/70 | Part C ___/100 | Total ___/200&#10;Weak areas found: ___&#10;Plan for improvement: ___"></textarea></div>
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- PHASE 4 BANNER -->
+<!-- ================================================================ -->
+<div class="phase-banner pb4">
+  <div class="pb-icon">⚔️</div>
+  <div><h3>PHASE 4 — Final Push: Mocks + Revision (Dec 16 – Dec 18)</h3>
+  <p>Finish Evolution/Diversity + Aptitude. Mocks #2 and #3. Formula sheets. Zero new content after Dec 17 evening.</p></div>
+</div>
+
+<div class="day-card pm" id="day22_24">
+  <div class="day-hdr" onclick="toggleDay('day22_24')"><div class="day-left"><div class="day-num-badge">22–24</div><div class="day-titles"><div class="day-name">Tue 16 – Thu 18 Dec 2026 <span class="today-tag" style="display:none;" id="todayTag_day22_24">TODAY</span></div><div class="day-type">🏫 Tue College | 🏠 Wed–Thu (Bunk if needed)</div></div></div><div class="day-right"><div class="focus-pill">Evo/Diversity+Apt+Mocks #2&#38;#3</div><div class="arrow">▼</div></div></div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th>Date</th><th>Activity</th><th>Details</th></tr></thead><tbody>
+      <tr><td class="ts">Dec 16 (Tue)</td><td><span class="tag tv">📹</span> Evo/Diversity finish + Apt</td><td>Morning: Evo 11–24+. College gap: Diversity remaining. Night: Aptitude 6–17 FINISH ✅</td></tr>
+      <tr><td class="ts">Dec 17 (Wed)</td><td><span class="tag tm">🎯 MOCK #2</span> + All units recap</td><td>6–9: MOCK #2. 9–11: Analysis. 11–14: Evo/Diversity remaining FINISH ✅ + PYQs. 14–21: Formula sheets all units. Sleep by 10 PM.</td></tr>
+      <tr><td class="ts">Dec 18 (Thu)</td><td><span class="tag tm">🎯 MOCK #3</span> + Final revision</td><td>6–9: MOCK #3 (FINAL). 9–11: Analysis. 11–18: Targeted weak unit revision ONLY. 18–21: Formula sheets + light recap. 21: SLEEP 🔒</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block"><div class="tracker-title">✅ Days 22–24 Progress Tracker</div><div class="tracker-items">
+      <label class="cb-row"><input type="checkbox" id="d22_evo_done" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Evolution + Diversity ALL COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d22_evo_pyq" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Evo + Diversity PYQs solved</span></label>
+      <label class="cb-row"><input type="checkbox" id="d22_apt_done" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Aptitude ALL 17 videos COMPLETE ✅</span></label>
+      <label class="cb-row"><input type="checkbox" id="d23_mock2" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">🎯 MOCK TEST #2 attempted + analyzed</span></label>
+      <label class="cb-row"><input type="checkbox" id="d23_formulas" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Formula sheets made (all units)</span></label>
+      <label class="cb-row"><input type="checkbox" id="d24_mock3" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">🎯 MOCK TEST #3 (FINAL) attempted + analyzed</span></label>
+      <label class="cb-row"><input type="checkbox" id="d24_weak" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Weak unit targeted revision done</span></label>
+      <label class="cb-row"><input type="checkbox" id="d24_sleep" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">😴 Slept by 9 PM on Dec 18</span></label>
+    </div></div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 Mock #2 &amp; #3 Scores</div>
+    <textarea class="notes-ta" id="n_day22_24" placeholder="Mock #2: A___/30 | B___/70 | C___/100 | Total ___/200 | Weak: ___&#10;Mock #3: A___/30 | B___/70 | C___/100 | Total ___/200 | Weak: ___&#10;Trend: improving? ___"></textarea></div>
+    <div class="note-hint" style="border-left-color:var(--red);"><strong>⚠️ Dec 18 Rule:</strong> Stop all studying by 9 PM. Confirm exam center, pack bag. 8 hours sleep before exam — non-negotiable.</div>
+  </div>
+</div>
+
+
+<!-- ================================================================ -->
+<!-- PHASE 5 / EXAM DAY -->
+<!-- ================================================================ -->
+<div class="phase-banner pb5">
+  <div class="pb-icon">🏁</div>
+  <div><h3>PHASE 5 — Exam Day: 19th December 2026 at 3:00 PM IST</h3>
+  <p>No new material. No stress. Wake at 6 AM. Good breakfast. Reach exam center 1h early. Trust 25 days of sacrifices. You've got this. 💪</p></div>
+</div>
+
+<div class="day-card pe" id="dayExam">
+  <div class="day-hdr" onclick="toggleDay('dayExam')"><div class="day-left"><div class="day-num-badge">🎯</div><div class="day-titles"><div class="day-name">Friday, 19 Dec 2026 — EXAM DAY <span class="today-tag" style="display:none;" id="todayTag_dayExam">TODAY</span></div><div class="day-type">CSIR UGC DBT NET Life Sciences &amp; Biotechnology • 3:00 PM IST</div></div></div><div class="day-right"><div class="focus-pill" style="background:rgba(225,112,85,.2);color:var(--red);">YOU ARE READY 💪</div><div class="arrow">▼</div></div></div>
+  <div class="day-body">
+    <div class="tbl-wrap"><table class="sch-tbl"><thead><tr><th style="width:120px">Time</th><th>What to do</th></tr></thead><tbody>
+      <tr><td class="ts">6:00 AM</td><td>Wake. Light exercise 15 min. High-protein breakfast (eggs/dal/oats). Hydrate well.</td></tr>
+      <tr><td class="ts">6:30–7:30</td><td>Final glance at formula sheets ONLY. No new reading. Close books after this.</td></tr>
+      <tr><td class="ts">7:30</td><td>Pack bag: Admit card ✓ Photo ID ✓ 2 pens ✓ Water bottle ✓ Small snack ✓</td></tr>
+      <tr><td class="ts">8:00–13:00</td><td>Leave home early. Reach exam center 1+ hour before start. Relax, don't cram outside.</td></tr>
+      <tr><td class="ts">In Exam Hall</td><td><strong>Strategy:</strong> Part A first (30 min → target 15/20). Part B next (60 min → attempt 35, skip if &gt;60s). Part C last (90 min → 25 questions, 80%+ confident only). Negative marking is real!</td></tr>
+      <tr><td class="ts">After Exam</td><td>🎉 CELEBRATE. Whatever happens — 25 days of warrior preparation was worth it.</td></tr>
+    </tbody></table></div>
+    <div class="tracker-block"><div class="tracker-title">✅ Exam Day Checklist</div><div class="tracker-items">
+      <label class="cb-row"><input type="checkbox" id="ex_admitcard" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Admit card printed + verified</span></label>
+      <label class="cb-row"><input type="checkbox" id="ex_photoid" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Photo ID packed (Aadhar/PAN/Passport)</span></label>
+      <label class="cb-row"><input type="checkbox" id="ex_route" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Exam center route confirmed</span></label>
+      <label class="cb-row"><input type="checkbox" id="ex_packed" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">Bag packed night before</span></label>
+      <label class="cb-row"><input type="checkbox" id="ex_exam_done" onchange="saveCB(this)"><span class="cb-box">✓</span><span class="cb-txt">🎉 EXAM GIVEN — 25 days COMPLETE!</span></label>
+    </div></div>
+    <div class="notes-wrap"><div class="notes-lbl">📝 Post-Exam Reflection</div>
+    <textarea class="notes-ta" id="n_exam" placeholder="How the exam went…&#10;Parts I nailed: ___&#10;Tough areas: ___&#10;Estimated score: ___&#10;How I feel: ___"></textarea></div>
+    <div class="note-hint" style="border-left-color:var(--green);"><strong>🏆 Qualifying Target:</strong> Part A ~22/30 + Part B ~52/70 + Part C ~64/100 = <strong>~138/200</strong> (above general cutoff ~95–105). JRF target: 150+.</div>
+  </div>
+</div>
+
+
+<!-- ===== GLOBAL TRACKER TABLE ===== -->
+<div class="sec-hdr"><div class="ico" style="background:rgba(0,184,148,.2)">📈</div><h2>Mock Test Score Tracker</h2></div>
+<div class="trk-wrap">
+<table class="trk-tbl">
+<thead><tr><th>Mock #</th><th>Date</th><th>Part A (/30)</th><th>Part B (/70)</th><th>Part C (/100)</th><th>Total (/200)</th><th>Weak Areas</th></tr></thead>
+<tbody>
+<tr><td><strong>#1</strong></td><td>Sat Dec 13</td><td><input class="inp" id="m1a" placeholder="__/30" oninput="saveInput(this)"></td><td><input class="inp" id="m1b" placeholder="__/70" oninput="saveInput(this)"></td><td><input class="inp" id="m1c" placeholder="__/100" oninput="saveInput(this)"></td><td><input class="inp" id="m1t" placeholder="__/200" oninput="saveInput(this)"></td><td><input class="inp" id="m1w" placeholder="Weak units…" oninput="saveInput(this)"></td></tr>
+<tr><td><strong>#2</strong></td><td>Wed Dec 17</td><td><input class="inp" id="m2a" placeholder="__/30" oninput="saveInput(this)"></td><td><input class="inp" id="m2b" placeholder="__/70" oninput="saveInput(this)"></td><td><input class="inp" id="m2c" placeholder="__/100" oninput="saveInput(this)"></td><td><input class="inp" id="m2t" placeholder="__/200" oninput="saveInput(this)"></td><td><input class="inp" id="m2w" placeholder="Weak units…" oninput="saveInput(this)"></td></tr>
+<tr><td><strong>#3 (Final)</strong></td><td>Thu Dec 18</td><td><input class="inp" id="m3a" placeholder="__/30" oninput="saveInput(this)"></td><td><input class="inp" id="m3b" placeholder="__/70" oninput="saveInput(this)"></td><td><input class="inp" id="m3c" placeholder="__/100" oninput="saveInput(this)"></td><td><input class="inp" id="m3t" placeholder="__/200" oninput="saveInput(this)"></td><td><input class="inp" id="m3w" placeholder="Weak units…" oninput="saveInput(this)"></td></tr>
+<tr><td><strong>🎯 Actual Exam</strong></td><td>Fri Dec 19</td><td><input class="inp" id="exa" placeholder="__/30" oninput="saveInput(this)"></td><td><input class="inp" id="exb" placeholder="__/70" oninput="saveInput(this)"></td><td><input class="inp" id="exc" placeholder="__/100" oninput="saveInput(this)"></td><td><input class="inp" id="ext" placeholder="__/200" oninput="saveInput(this)" style="font-weight:700;"></td><td><input class="inp" id="exn" placeholder="Notes…" oninput="saveInput(this)"></td></tr>
+</tbody>
+</table>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+  <div class="quote">"The pain of discipline is nothing compared to the pain of regret."</div>
+  <p>25 days. 10 units. 3 mocks. 1 exam. 1 dream. <strong>Make it happen, Biswarup. 💪</strong></p>
+  <p style="margin-top:8px;font-size:.75em;opacity:.5;">v3.0 — Correct calendar • 1.75× speed • Per-task checkboxes • localStorage auto-save • Mobile responsive • Live countdown • GitHub Pages</p>
+</div>
+
+</div><!-- /container -->
+
+<script>
+// ========== THEME ==========
+const getTheme=()=>localStorage.getItem('csir_theme')||'dark';
+const applyTheme=t=>{
+  document.documentElement.setAttribute('data-theme',t);
+  document.getElementById('themeBtn').textContent=t==='dark'?'☀️ Light':'🌙 Dark';
+  localStorage.setItem('csir_theme',t);
+};
+const toggleTheme=()=>applyTheme(getTheme()==='dark'?'light':'dark');
+applyTheme(getTheme());
+
+// ========== COUNTDOWN (tick-tock, no drift) ==========
+const TARGET=new Date('2026-12-19T15:00:00+05:30').getTime();
+const pad=n=>String(n).padStart(2,'0');
+let cdInterval;
+function tickCountdown(){
+  const diff=TARGET-Date.now();
+  if(diff<=0){
+    clearInterval(cdInterval);
+    document.getElementById('cdGrid').style.display='none';
+    document.getElementById('cdDone').style.display='block';
+    document.getElementById('cdBar').textContent='Best of Luck 🥳';
+    document.getElementById('daysLeft').textContent='0';
+    return;
+  }
+  const days=Math.floor(diff/(1000*60*60*24));
+  const hrs=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  const mins=Math.floor((diff%(1000*60*60))/(1000*60));
+  const secs=Math.floor((diff%(1000*60))/1000);
+  document.getElementById('cdDays').textContent=pad(days);
+  document.getElementById('cdHrs').textContent=pad(hrs);
+  document.getElementById('cdMins').textContent=pad(mins);
+  document.getElementById('cdSecs').textContent=pad(secs);
+  document.getElementById('cdBar').textContent=`⏱ ${pad(days)}d ${pad(hrs)}h ${pad(mins)}m ${pad(secs)}s`;
+  document.getElementById('daysLeft').textContent=days;
+}
+tickCountdown();
+cdInterval=setInterval(tickCountdown,1000);
+
+// ========== SAVE BADGE ==========
+let saveTimer;
+const showSaved=()=>{
+  const el=document.getElementById('saveBadge');
+  el.classList.add('show');
+  clearTimeout(saveTimer);
+  saveTimer=setTimeout(()=>el.classList.remove('show'),1800);
+};
+
+// ========== COLLAPSE ==========
+function toggleDay(id){
+  const c=document.getElementById(id);
+  c.classList.toggle('collapsed');
+  localStorage.setItem('csir_col_'+id,c.classList.contains('collapsed')?'1':'0');
+}
+function loadCollapseStates(){
+  document.querySelectorAll('.day-card[id]').forEach(c=>{
+    if(localStorage.getItem('csir_col_'+c.id)==='1')c.classList.add('collapsed');
+  });
+}
+
+// ========== CHECKBOXES ==========
+function saveCB(el){
+  localStorage.setItem('csir_cb_'+el.id,el.checked?'1':'0');
+  showSaved();
+}
+function loadCBs(){
+  document.querySelectorAll('input[type="checkbox"]').forEach(cb=>{
+    const v=localStorage.getItem('csir_cb_'+cb.id);
+    if(v!==null)cb.checked=v==='1';
+  });
+}
+
+// ========== INPUTS & TEXTAREAS ==========
+function saveInput(el){
+  localStorage.setItem('csir_inp_'+el.id,el.value);
+  showSaved();
+}
+function loadInputs(){
+  document.querySelectorAll('.inp,.notes-ta').forEach(el=>{
+    const v=localStorage.getItem('csir_inp_'+el.id);
+    if(v!==null)el.value=v;
+  });
+}
+// attach textarea auto-save
+document.querySelectorAll('.notes-ta').forEach(ta=>{
+  ta.addEventListener('input',()=>{
+    localStorage.setItem('csir_inp_'+ta.id,ta.value);
+    showSaved();
+  });
+});
+
+// ========== TODAY HIGHLIGHTING ==========
+// Map day card id -> start date (IST midnight)
+const dayMap={
+  'day1':'2026-11-25','day2':'2026-11-26','day3':'2026-11-27',
+  'day4':'2026-11-28','day5':'2026-11-29','day6':'2026-11-30',
+  'day7':'2026-12-01','day8':'2026-12-02','day9':'2026-12-03',
+  'day10_17_dec4':'2026-12-04','day18_21':'2026-12-12',
+  'day22_24':'2026-12-16','dayExam':'2026-12-19'
+};
+// Extended range map for multi-day cards
+const rangeMap={
+  'day10_17':['2026-12-04','2026-12-11'],
+  'day18_21':['2026-12-12','2026-12-15'],
+  'day22_24':['2026-12-16','2026-12-18'],
+  'dayExam':['2026-12-19','2026-12-19']
+};
+function highlightToday(){
+  const now=new Date();
+  const todayStr=now.toISOString().slice(0,10);
+  // Single-day cards
+  Object.entries(dayMap).forEach(([id,date])=>{
+    const card=document.getElementById(id);
+    const tag=document.getElementById('todayTag_'+id);
+    if(!card)return;
+    if(date===todayStr){card.classList.add('today');if(tag)tag.style.display='inline';}
+  });
+  // Multi-day range cards
+  Object.entries(rangeMap).forEach(([id,[start,end]])=>{
+    const card=document.getElementById(id);
+    const tag=document.getElementById('todayTag_'+id);
+    if(!card)return;
+    if(todayStr>=start&&todayStr<=end){
+      card.classList.add('today');
+      if(tag)tag.style.display='inline';
+      // Auto-open today's card
+      card.classList.remove('collapsed');
+      localStorage.setItem('csir_col_'+id,'0');
+      card.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  });
+  // Single day cards auto-open today
+  Object.entries(dayMap).forEach(([id,date])=>{
+    if(date===todayStr){
+      const card=document.getElementById(id);
+      if(card){
+        card.classList.remove('collapsed');
+        localStorage.setItem('csir_col_'+id,'0');
+        setTimeout(()=>card.scrollIntoView({behavior:'smooth',block:'start'}),400);
+      }
+    }
+  });
+}
+
+// ========== INIT ==========
+window.addEventListener('DOMContentLoaded',()=>{
+  loadCBs();
+  loadInputs();
+  loadCollapseStates();
+  highlightToday();
+});
+</script>
+</body>
+</html>
